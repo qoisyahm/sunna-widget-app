@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi SUNNA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2F3F5,#08090B);--panel:light-dark(#FFFFFF,#111214);--line:light-dark(#E1E3E6,#1F2023);--ink:light-dark(#121317,#EDEEF0);--muted:light-dark(#6B6E74,#9A9DA3);--em:light-dark(#1F5C4A,#8CC2AC)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Geist,system-ui,sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,16px) 64px}
+.brand{font-weight:500;letter-spacing:.4em;font-size:13px}
+h1{font-weight:300;font-size:clamp(32px,6vw,46px);line-height:1.05;letter-spacing:-.02em;margin:28px 0 8px;text-wrap:balance}
+.date{color:var(--muted);font-size:14px;margin:0 0 24px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px}
+nav a:focus-visible,a:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+.hero{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin-bottom:12px}
+.hero div{border-top:1px solid var(--line);padding-top:14px}
+.hero b{display:block;font-weight:300;font-size:clamp(24px,4vw,32px);line-height:1.1;letter-spacing:-.01em}
+.hero span{color:var(--muted);font-size:14px}
+.hero p{grid-column:1/-1;margin:0;color:var(--muted)}
+section{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,4vw,30px);margin-top:12px}
+h2{font-weight:500;font-size:20px;line-height:1.3;margin:0 0 10px}
+h2 .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--em);margin-right:10px;vertical-align:middle}
+section p{margin:0 0 12px}section p:last-child{margin:0}
+code{font-size:14px;background:var(--bg);padding:1px 6px;border-radius:6px;overflow-wrap:anywhere}
+a{color:var(--em)}
+.lang{margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+footer{color:var(--muted);font-size:13px;margin-top:40px}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">SUNNA</div>
+  <h1 id="id">Kebijakan Privasi</h1>
+  <p class="date">Berlaku sejak 11 Desember 2026</p>
+  <nav><a href="#id">Bahasa Indonesia</a><a href="#en">English</a></nav>
+
+  <div class="hero">
+    <div><b>Tanpa akun</b><span>Tidak ada login atau pendaftaran</span></div>
+    <div><b>Tanpa server</b><span>SUNNA tidak punya backend sendiri</span></div>
+    <div><b>Tanpa iklan</b><span>Tidak ada SDK iklan</span></div>
+    <div><b>Tanpa pelacakan</b><span>Tidak ada analytics</span></div>
+    <p>SUNNA adalah aplikasi widget ayat harian, jadwal salat, dan tasbih. Semua perhitungan dilakukan di HP-mu.</p>
+  </div>
+
+  <section>
+    <h2><span class="dot"></span>Lokasi perkiraan (opsional)</h2>
+    <p>Kalau kamu mengizinkan, SUNNA membaca lokasi perkiraan HP (izin <code>ACCESS_COARSE_LOCATION</code>) untuk menghitung jadwal salat. Perhitungan jadwal dilakukan sepenuhnya di HP.</p>
+    <p>Untuk menampilkan nama kota, koordinat itu diteruskan satu kali ke layanan geocoding bawaan Android (<code>Geocoder</code>), yang di sebagian besar HP disediakan oleh Google dan mengikuti <a href="https://policies.google.com/privacy">kebijakan privasi Google</a>. SUNNA sendiri tidak mengirim lokasimu ke server mana pun.</p>
+    <p>Kamu juga bisa memilih kota dari daftar tanpa memberi izin lokasi sama sekali.</p>
+  </section>
+
+  <section>
+    <h2>Pengaturan dan hitungan tasbih</h2>
+    <p>Pilihan bahasa, tema, font, kota tersimpan, dan hitungan tasbih disimpan hanya di HP. Data ini ikut cadangan otomatis Android ke akun Google kamu kalau fitur cadangan di HP aktif, dan terhapus saat aplikasi di-uninstall.</p>
+  </section>
+
+  <section>
+    <h2>Yang tidak dikumpulkan</h2>
+    <p>SUNNA tidak mengumpulkan, menjual, atau membagikan data pribadi. Tidak ada nama, email, nomor HP, kontak, foto, atau riwayat penggunaan yang dikirim ke luar HP. SUNNA tidak ditujukan khusus untuk anak di bawah 13 tahun.</p>
+  </section>
+
+  <section>
+    <h2>Perubahan dan kontak</h2>
+    <p>Kalau kebijakan ini berubah, versi terbaru dipasang di halaman ini dengan tanggal berlaku yang baru.</p>
+    <p>Pertanyaan soal privasi: <span id="contact-id">alamat email developer akan dicantumkan di sini</span>.</p>
+  </section>
+
+  <div class="lang">
+    <div class="brand">SUNNA</div>
+    <h1 id="en">Privacy Policy</h1>
+    <p class="date">Effective 11 December 2026</p>
+
+    <section>
+      <h2><span class="dot"></span>Approximate location (optional)</h2>
+      <p>With your permission, SUNNA reads your phone's approximate location (<code>ACCESS_COARSE_LOCATION</code>) to calculate prayer times, entirely on the phone.</p>
+      <p>To show a city name, the coordinates are passed once to Android's built-in geocoding service (<code>Geocoder</code>), which on most phones is provided by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. SUNNA itself never sends your location to any server. You can also pick a city from a list without granting location access.</p>
+    </section>
+    <section>
+      <h2>Settings and tasbih count</h2>
+      <p>Your language, theme, font, saved city and tasbih count are stored only on the phone. They are included in Android's automatic backup to your Google account if backup is on, and are removed when you uninstall the app.</p>
+    </section>
+    <section>
+      <h2>What is not collected</h2>
+      <p>SUNNA has no accounts, no server of its own, no ads and no analytics. It does not collect, sell or share personal data. It is not directed at children under 13.</p>
+    </section>
+    <section>
+      <h2>Changes and contact</h2>
+      <p>If this policy changes, the new version is posted on this page with a new effective date. Privacy questions: <span id="contact-en">the developer's email address will be listed here</span>.</p>
+    </section>
+  </div>
+
+  <footer>SUNNA · Ayat harian, jadwal salat, tasbih</footer>
+</main>
+</body>
+</html>

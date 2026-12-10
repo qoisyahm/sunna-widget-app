@@ -1,0 +1,31 @@
+package id.sunna.app.data
+
+/** Manual fallback when location permission is denied. Coordinates are city centres. */
+val Cities = listOf(
+    SavedLocation(5.5483, 95.3238, "Banda Aceh"),
+    SavedLocation(3.5952, 98.6722, "Medan"),
+    SavedLocation(-0.9471, 100.4172, "Padang"),
+    SavedLocation(0.5071, 101.4478, "Pekanbaru"),
+    SavedLocation(-2.9761, 104.7754, "Palembang"),
+    SavedLocation(-6.2088, 106.8456, "Jakarta"),
+    SavedLocation(-6.5950, 106.8166, "Bogor"),
+    SavedLocation(-6.4025, 106.7942, "Depok"),
+    SavedLocation(-6.1783, 106.6319, "Tangerang"),
+    SavedLocation(-6.2383, 106.9756, "Bekasi"),
+    SavedLocation(-6.9175, 107.6191, "Bandung"),
+    SavedLocation(-6.9667, 110.4167, "Semarang"),
+    SavedLocation(-7.7956, 110.3695, "Yogyakarta"),
+    SavedLocation(-7.5755, 110.8243, "Surakarta"),
+    SavedLocation(-7.2575, 112.7521, "Surabaya"),
+    SavedLocation(-7.9666, 112.6326, "Malang"),
+    SavedLocation(-8.6705, 115.2126, "Denpasar"),
+    SavedLocation(-8.5833, 116.1167, "Mataram"),
+    SavedLocation(-10.1772, 123.6070, "Kupang"),
+    SavedLocation(-0.0263, 109.3425, "Pontianak"),
+    SavedLocation(-3.3186, 114.5944, "Banjarmasin"),
+    SavedLocation(-1.2379, 116.8529, "Balikpapan"),
+    SavedLocation(-5.1477, 119.4327, "Makassar"),
+    SavedLocation(1.4748, 124.8421, "Manado"),
+    SavedLocation(-3.6954, 128.1814, "Ambon"),
+    SavedLocation(-2.5337, 140.7181, "Jayapura"),
+)

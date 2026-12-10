@@ -1,0 +1,12 @@
+<resources>
+    <string name="widget_ayah_label">Daily Ayah</string>
+    <string name="widget_ayah_desc">One ayah a day, changes at 00.00</string>
+    <string name="widget_next_prayer_label">Next Prayer</string>
+    <string name="widget_next_prayer_desc">Countdown to the next prayer</string>
+    <string name="widget_schedule_label">Prayer Times</string>
+    <string name="widget_schedule_desc">Upcoming prayer times in one row</string>
+    <string name="widget_tasbih_label">Tasbih</string>
+    <string name="widget_tasbih_desc">Tap to add to the count</string>
+    <string name="widget_quote_label">Daily Reminder</string>
+    <string name="widget_quote_desc">One short reminder, a new one every day</string>
+</resources>
