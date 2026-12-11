@@ -4,28 +4,34 @@
 SUNNA Widget App
 
 ## Deskripsi singkat (maks 80)
-Widget ayat harian, jadwal salat, countdown, dan tasbih. Offline, tanpa iklan.
+Widget ayat harian, jadwal salat, baca Quran, dan tasbih. Jalan offline.
 
 ## Deskripsi lengkap (maks 4000)
-SUNNA menaruh ayat harian, jadwal salat, dan tasbih langsung di home screen. Desainnya tenang, monokrom, dan tanpa gangguan.
+SUNNA menaruh ayat harian, jadwal salat, Al-Qur'an, dan tasbih langsung di home screen. Desainnya tenang, monokrom, dan tanpa gangguan.
 
 AYAT HARIAN
 Satu ayat pilihan tiap hari, lengkap dengan teks Arab, terjemahan Kemenag RI (Indonesia) atau Pickthall (Inggris), dan rujukan surah. Ayat yang sama tampil di app dan semua widget.
 
+BACA AL-QUR'AN
+114 surah dengan teks Arab dan terjemahan Indonesia atau Inggris. Cari surah dan lanjutkan membaca dari terakhir kali berhenti.
+
 JADWAL SALAT
 Dihitung langsung di HP dengan parameter Kemenag RI (Subuh 20°, Isya 18°). Pakai lokasi perkiraan atau pilih kota sendiri. Countdown ke waktu salat berikutnya.
+
+TARGET HARIAN
+Atur berapa ayat yang mau dibaca dan berapa dzikir yang mau dihitung tiap hari, lalu centang salat lima waktu.
 
 TASBIH
 Ketuk di mana saja untuk menghitung, dengan target 33, 99, atau angka sendiri. Bisa juga dari widget.
 
-5 WIDGET
-Ayat hari ini, salat berikutnya, jadwal hari ini, tasbih, dan pengingat harian. Tiga gaya: transparan, terang, gelap.
+6 WIDGET
+Ayat hari ini, salat berikutnya, jadwal hari ini, target harian, tasbih, dan pengingat harian. Tiga gaya: transparan, terang, gelap.
 
 PILIHAN TAMPILAN
 Bahasa Indonesia atau Inggris, tema terang atau gelap, enam font Arab.
 
 PRIVASI
-Tanpa akun, tanpa iklan, tanpa pelacakan. Semua fitur jalan offline.
+Tanpa akun dan tanpa pelacakan. Semua fitur jalan offline.
 
 Sumber teks dan lisensi lengkap ada di halaman Sumber Data dalam app.
 
