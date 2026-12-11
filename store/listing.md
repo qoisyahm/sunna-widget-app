@@ -32,12 +32,12 @@ Sumber teks dan lisensi lengkap ada di halaman Sumber Data dalam app.
 ---
 
 ## English short description
-Daily ayah, prayer times, countdown and tasbih widgets. Offline, no ads.
+Daily verse, prayer times, countdown and tasbih widgets. Offline, no ads.
 
 ## English full description
-SUNNA puts a daily ayah, prayer times and a tasbih counter on your home screen, in a calm monochrome design.
+SUNNA puts a daily verse, prayer times and a tasbih counter on your home screen, in a calm monochrome design.
 
-DAILY AYAH: one verse a day in Arabic with the Kemenag (Indonesian) or Pickthall (English) translation and its reference.
+DAILY VERSE: one verse a day in Arabic with the Kemenag (Indonesian) or Pickthall (English) translation and its reference.
 PRAYER TIMES: calculated on your phone with Kemenag RI parameters, from your approximate location or a city you pick, with a countdown to the next prayer.
 TASBIH: tap anywhere to count, with 33, 99 or a custom target, also from a widget.
 5 WIDGETS in clear, light or dark style.

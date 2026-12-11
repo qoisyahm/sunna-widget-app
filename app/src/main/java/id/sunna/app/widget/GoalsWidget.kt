@@ -67,7 +67,7 @@ class GoalsWidget : GlanceAppWidget() {
                         modifier = GlanceModifier.padding(start = 4.dp, bottom = 8.dp),
                     )
                     GoalRow(
-                        c, lang.t("Baca ${g.readGoal} ayat Quran", "Read ${g.readGoal} ayahs of Quran"),
+                        c, lang.t("Baca ${g.readGoal} ayat Quran", "Read ${g.readGoal} verses of Quran"),
                         g.readToday, g.readGoal, openApp(context, MainActivity.TAB_CONTINUE),
                     )
                     Spacer(GlanceModifier.height(6.dp))

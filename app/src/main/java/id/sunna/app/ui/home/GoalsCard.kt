@@ -49,7 +49,7 @@ fun GoalsCard(modifier: Modifier = Modifier) {
         Label(tr("Target hari ini", "Today's goals"), color = MaterialTheme.colorScheme.tertiary)
         Spacer(Modifier.height(14.dp))
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            GoalRow(tr("Baca ${g.readGoal} ayat", "Read ${g.readGoal} ayahs"), g.readToday, g.readGoal, g.readDone)
+            GoalRow(tr("Baca ${g.readGoal} ayat", "Read ${g.readGoal} verses"), g.readToday, g.readGoal, g.readDone)
             GoalRow(tr("Dzikir ${g.dhikrGoal}×", "Dhikr ${g.dhikrGoal}×"), g.dhikrToday, g.dhikrGoal, g.dhikrDone)
             GoalRow(tr("Salat 5 waktu", "Five daily prayers"), g.salatDone, 5, g.allSalat, hint = tr("ketuk untuk centang", "tap to tick")) {
                 scope.launch {

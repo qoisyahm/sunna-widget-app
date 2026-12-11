@@ -128,9 +128,9 @@ fun OnboardingScreen(prayerVm: PrayerViewModel, onDone: () -> Unit) {
             Step.NAME -> NameStep { scope.launch { repo.setUserName(it); next() } }
             Step.READ_GOAL -> QuestionStep(
                 progress = 1, total = 2,
-                question = tr("Berapa ayat Quran yang ingin kamu baca tiap hari?", "How many ayahs of Quran do you want to read each day?"),
+                question = tr("Berapa ayat Quran yang ingin kamu baca tiap hari?", "How many verses of Quran do you want to read each day?"),
                 hint = tr("Bisa diubah kapan saja di Pengaturan.", "You can change this any time in Settings."),
-                options = listOf(5, 10, 20, 50), label = { tr("$it ayat", "$it ayahs") },
+                options = listOf(5, 10, 20, 50), label = { tr("$it ayat", "$it verses") },
                 selected = goals.readGoal,
             ) { scope.launch { repo.setReadGoal(it); delay(250); next() } }
             Step.DHIKR_GOAL -> QuestionStep(
@@ -176,7 +176,7 @@ private fun Welcome(onNext: () -> Unit) {
             )
             Spacer(Modifier.height(8.dp))
             Text(
-                tr("Ayat harian, jadwal salat, dan tasbih, langsung di layar utama.", "Daily ayah, prayer times and tasbih, right on your home screen."),
+                tr("Ayat harian, jadwal salat, dan tasbih, langsung di layar utama.", "Daily verse, prayer times and tasbih, right on your home screen."),
                 style = MaterialTheme.typography.bodyLarge,
                 color = Paper.copy(alpha = 0.75f),
                 textAlign = TextAlign.Center,
@@ -225,7 +225,7 @@ private fun PhoneMock() {
                 PrayerRow(highlight = Prayer.ASHAR, iconSize = 14, textSize = 9)
             }
             MiniPanel {
-                Text(tr("AYAT HARI INI", "TODAY'S AYAH"), style = MaterialTheme.typography.labelSmall.copy(fontSize = 8.sp), color = MaterialTheme.colorScheme.tertiary)
+                Text(tr("AYAT HARI INI", "TODAY'S VERSE"), style = MaterialTheme.typography.labelSmall.copy(fontSize = 8.sp), color = MaterialTheme.colorScheme.tertiary)
                 Spacer(Modifier.height(6.dp))
                 Text(
                     ayah.arabic,
@@ -245,7 +245,7 @@ private fun PhoneMock() {
             MiniPanel {
                 Text(tr("TARGET HARI INI", "TODAY'S GOALS"), style = MaterialTheme.typography.labelSmall.copy(fontSize = 8.sp), color = Paper.copy(alpha = 0.6f))
                 Spacer(Modifier.height(6.dp))
-                MiniGoal(tr("Baca 10 ayat", "Read 10 ayahs"), 0.7f)
+                MiniGoal(tr("Baca 10 ayat", "Read 10 verses"), 0.7f)
                 Spacer(Modifier.height(4.dp))
                 MiniGoal(tr("Salat 5 waktu", "Five prayers"), 0.6f)
             }
@@ -338,7 +338,7 @@ private fun NameStep(onSubmit: (String) -> Unit) {
     var text by rememberSaveable { mutableStateOf("") }
     val greeting = tr(
         "Assalamu'alaikum! Aku SUNNA, teman harianmu untuk ayat, salat, dan dzikir.\n\nSebelum mulai, kamu mau dipanggil siapa?",
-        "Assalamu'alaikum! I'm SUNNA, your daily companion for ayahs, prayer and dhikr.\n\nBefore we start, what should I call you?",
+        "Assalamu'alaikum! I'm SUNNA, your daily companion for verses, prayer and dhikr.\n\nBefore we start, what should I call you?",
     )
     Column(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(horizontal = 24.dp, vertical = 16.dp)) {
         Crescent(Modifier.align(Alignment.CenterHorizontally))
@@ -486,7 +486,7 @@ private fun ReadyStep(name: String, readGoal: Int, dhikrGoal: Int, onDone: () ->
             Text(
                 tr(
                     "Target harianmu: baca $readGoal ayat dan dzikir $dhikrGoal×. Pantau di Beranda atau widget Target Harian.",
-                    "Your daily goals: read $readGoal ayahs and $dhikrGoal× dhikr. Track them on Home or with the Daily Goals widget.",
+                    "Your daily goals: read $readGoal verses and $dhikrGoal× dhikr. Track them on Home or with the Daily Goals widget.",
                 ),
                 style = MaterialTheme.typography.bodyLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,

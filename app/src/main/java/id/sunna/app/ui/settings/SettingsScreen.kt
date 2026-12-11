@@ -101,11 +101,11 @@ fun SettingsScreen(prayerVm: PrayerViewModel, onBack: () -> Unit, openSources: (
             scope.launch { repo.setAppLang(it); WidgetUpdater.refreshNow(context) }
         }
         Options(tr("Tema app", "App theme"), AppTheme.entries, appTheme, { lang.t(it.label, it.en) }) { scope.launch { repo.setAppTheme(it) } }
-        Options(tr("Ukuran teks ayat", "Ayah text size"), AyahSize.entries, ayahSize, { lang.t(it.label, it.en) }) { scope.launch { repo.setAyahSize(it) } }
+        Options(tr("Ukuran teks ayat", "Verse text size"), AyahSize.entries, ayahSize, { lang.t(it.label, it.en) }) { scope.launch { repo.setAyahSize(it) } }
         ArabicFontPicker(arabicFont) { scope.launch { repo.setArabicFont(it) } }
 
         Section(tr("TARGET HARIAN", "DAILY GOALS"))
-        Options(tr("Baca Quran (ayat per hari)", "Quran reading (ayahs a day)"), listOf(5, 10, 20, 50), goals.readGoal, { "$it" }) {
+        Options(tr("Baca Quran (ayat per hari)", "Quran reading (verses a day)"), listOf(5, 10, 20, 50), goals.readGoal, { "$it" }) {
             scope.launch { repo.setReadGoal(it); WidgetUpdater.refreshNow(context) }
         }
         Options(tr("Dzikir (hitungan tasbih per hari)", "Dhikr (tasbih count a day)"), listOf(33, 100, 300, 1000), goals.dhikrGoal, { "$it" }) {

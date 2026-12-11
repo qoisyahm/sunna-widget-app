@@ -36,7 +36,7 @@ Pertanyaan soal privasi: qoisyahmad.f@gmail.com
 
 Effective: 11 December 2026
 
-SUNNA is a widget app for a daily ayah, prayer times and a tasbih counter. It has no accounts, no server of its own, no ads, and no analytics or tracking.
+SUNNA is a widget app for a daily verse, prayer times and a tasbih counter. It has no accounts, no server of its own, no ads, and no analytics or tracking.
 
 **Approximate location (optional).** With your permission, SUNNA reads your phone's approximate location (`ACCESS_COARSE_LOCATION`) to calculate prayer times, entirely on the phone. To show a city name, the coordinates are passed once to Android's built-in geocoding service (`Geocoder`), which on most phones is provided by Google under its privacy policy (https://policies.google.com/privacy). SUNNA itself never sends your location to any server. You can also pick a city from a list without granting location access.
 

@@ -129,7 +129,7 @@ fun HomeScreen(
         GoalsCard(Modifier.enter(200))
         Spacer(Modifier.height(20.dp))
         Label(
-            tr("Ayat berganti setiap pukul 00.00", "A new ayah every day at 00.00"),
+            tr("Ayat berganti setiap pukul 00.00", "A new verse every day at 00.00"),
             modifier = Modifier.fillMaxWidth().wrapContentWidth(Alignment.CenterHorizontally).enter(220),
         )
         Spacer(Modifier.height(12.dp))
@@ -171,7 +171,7 @@ private fun AyahCard(ayah: Ayah, scale: Float, arabicFont: FontFamily) {
     Panel {
         Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Label(tr("Ayat hari ini", "Today's ayah"), Modifier.weight(1f), color = MaterialTheme.colorScheme.tertiary)
+                Label(tr("Ayat hari ini", "Today's verse"), Modifier.weight(1f), color = MaterialTheme.colorScheme.tertiary)
                 Text(
                     ayah.themeLabel(LocalLang.current),
                     style = MaterialTheme.typography.labelSmall.copy(letterSpacing = 0.5.sp),

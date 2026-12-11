@@ -1,6 +1,6 @@
 <resources>
-    <string name="widget_ayah_label">Daily Ayah</string>
-    <string name="widget_ayah_desc">One ayah a day, changes at 00.00</string>
+    <string name="widget_ayah_label">Daily Verse</string>
+    <string name="widget_ayah_desc">One verse a day, changes at 00.00</string>
     <string name="widget_next_prayer_label">Next Prayer</string>
     <string name="widget_next_prayer_desc">Countdown to the next prayer</string>
     <string name="widget_schedule_label">Prayer Times</string>

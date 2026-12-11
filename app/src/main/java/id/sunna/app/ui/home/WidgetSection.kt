@@ -39,7 +39,7 @@ import id.sunna.app.widget.WidgetUpdater
 import kotlinx.coroutines.launch
 
 private val widgets = listOf(
-    Triple("Ayat Harian" to "Daily Ayah", "4×2", AyahWidgetReceiver::class.java),
+    Triple("Ayat Harian" to "Daily Verse", "4×2", AyahWidgetReceiver::class.java),
     Triple("Salat Berikutnya" to "Next Prayer", "2×2", NextPrayerWidgetReceiver::class.java),
     Triple("Jadwal Salat" to "Prayer Times", "4×2", SchedulePrayerWidgetReceiver::class.java),
     Triple("Target Harian" to "Daily Goals", "4×2", GoalsWidgetReceiver::class.java),

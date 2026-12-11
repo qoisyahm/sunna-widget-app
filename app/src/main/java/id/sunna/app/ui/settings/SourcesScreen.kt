@@ -68,10 +68,10 @@ fun SourcesScreen(onBack: () -> Unit) {
             ),
         )
         Entry(
-            tr("Ayat harian", "Daily ayah"),
+            tr("Ayat harian", "Daily verse"),
             tr(
                 "Daftar ayat dipilih per tema (sabar, syukur, doa, dan lainnya). Setiap ayat ditampilkan dengan rujukan surah dan nomor ayatnya.",
-                "Ayat are picked by theme (patience, gratitude, dua, and more). Each one is shown with its surah and ayah number.",
+                "Verses are picked by theme (patience, gratitude, dua, and more). Each one is shown with its surah and verse number.",
             ),
         )
         Entry(

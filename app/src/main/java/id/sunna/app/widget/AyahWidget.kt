@@ -44,7 +44,7 @@ class AyahWidget : GlanceAppWidget() {
             WidgetFrame(c, openApp(context)) {
                 Column(GlanceModifier.fillMaxSize()) {
                     Text(
-                        lang.t("AYAT HARI INI", "TODAY'S AYAH"),
+                        lang.t("AYAT HARI INI", "TODAY'S VERSE"),
                         style = TextStyle(color = c.accentP, fontSize = 10.sp, fontWeight = FontWeight.Medium),
                     )
                     Spacer(GlanceModifier.defaultWeight())

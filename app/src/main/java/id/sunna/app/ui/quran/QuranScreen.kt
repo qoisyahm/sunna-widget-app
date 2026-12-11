@@ -113,8 +113,8 @@ fun ContinueCard(surah: Surah, ayah: Int, modifier: Modifier = Modifier, onClick
             Column(Modifier.weight(1f)) {
                 Text(surah.latin, style = MaterialTheme.typography.titleLarge, color = MaterialTheme.colorScheme.onSurface)
                 Text(
-                    if (ayah > 0) tr("Ayat $ayah dari ${surah.ayahs}", "Ayah $ayah of ${surah.ayahs}")
-                    else tr("${surah.ayahs} ayat", "${surah.ayahs} ayahs"),
+                    if (ayah > 0) tr("Ayat $ayah dari ${surah.ayahs}", "Verse $ayah of ${surah.ayahs}")
+                    else tr("${surah.ayahs} ayat", "${surah.ayahs} verses"),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
