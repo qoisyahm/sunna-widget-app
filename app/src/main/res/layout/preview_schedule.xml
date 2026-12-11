@@ -10,7 +10,7 @@
         <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
             android:src="@drawable/ic_prayer_subuh" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Subuh" android:textColor="#9A9DA3" android:textSize="12sp" />
+            android:text="@string/preview_subuh" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:fontFamily="sans-serif-light" android:text="04.03" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
@@ -19,7 +19,7 @@
         <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
             android:src="@drawable/ic_prayer_dzuhur" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Dzuhur" android:textColor="#9A9DA3" android:textSize="12sp" />
+            android:text="@string/preview_dzuhur" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:fontFamily="sans-serif-light" android:text="11.44" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
@@ -28,7 +28,7 @@
         <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
             android:src="@drawable/ic_prayer_ashar" android:tint="#8CC2AC" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Ashar" android:textColor="#EDEEF0" android:textSize="12sp" />
+            android:text="@string/preview_ashar" android:textColor="#EDEEF0" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:fontFamily="sans-serif-medium" android:text="15.11" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
@@ -37,7 +37,7 @@
         <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
             android:src="@drawable/ic_prayer_maghrib" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Maghrib" android:textColor="#9A9DA3" android:textSize="12sp" />
+            android:text="@string/preview_maghrib" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:fontFamily="sans-serif-light" android:text="18.00" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
@@ -46,7 +46,7 @@
         <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
             android:src="@drawable/ic_prayer_isya" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Isya" android:textColor="#9A9DA3" android:textSize="12sp" />
+            android:text="@string/preview_isya" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:fontFamily="sans-serif-light" android:text="19.16" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>

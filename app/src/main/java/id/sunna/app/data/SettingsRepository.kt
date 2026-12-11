@@ -78,6 +78,7 @@ private object Keys {
     val dhikrGoal = intPreferencesKey("goal_dhikr")
     val salatDone = intPreferencesKey("salat_done")
     val salatDay = longPreferencesKey("salat_day")
+    val userName = stringPreferencesKey("user_name")
 }
 
 private inline fun <reified E : Enum<E>> Preferences.enumOr(key: Preferences.Key<String>, default: E): E =
@@ -93,6 +94,8 @@ class SettingsRepository(private val context: Context) {
     val arabicFont: Flow<ArabicFontChoice> = context.store.data.map { it.enumOr(Keys.arabicFont, ArabicFontChoice.SCHEHERAZADE_NEW) }
     val reading: Flow<ReadingProgress> = context.store.data.map { it.reading() }
     val goals: Flow<DailyGoals> = context.store.data.map { it.goals() }
+    /** What the user asked to be called during onboarding; empty if skipped. Stays on the phone. */
+    val userName: Flow<String> = context.store.data.map { it[Keys.userName].orEmpty() }
 
     suspend fun setWidgetTheme(v: WidgetTheme) = context.store.edit { it[Keys.widgetTheme] = v.name }
     suspend fun setAppTheme(v: AppTheme) = context.store.edit { it[Keys.appTheme] = v.name }
@@ -124,6 +127,8 @@ class SettingsRepository(private val context: Context) {
         it[Keys.lastSurah] = surah
         it[Keys.lastAyah] = ayah
     }
+
+    suspend fun setUserName(v: String) = context.store.edit { it[Keys.userName] = v.trim().take(30) }
 
     suspend fun setReadGoal(v: Int) = context.store.edit { it[Keys.readGoal] = v.coerceIn(1, 1000) }
     suspend fun setDhikrGoal(v: Int) = context.store.edit { it[Keys.dhikrGoal] = v.coerceIn(1, 10000) }

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text shown in the widget picker previews. Follows the phone language. -->
+<resources>
+    <string name="preview_next_label">NEXT</string>
+    <string name="preview_next_prayer">Asr</string>
+    <string name="preview_ayah_label">TODAY\'S AYAH</string>
+    <string name="preview_tasbih_round">round 1 · target 33</string>
+    <string name="preview_tasbih_tap">Tap to +1</string>
+    <string name="preview_subuh">Fajr</string>
+    <string name="preview_dzuhur">Dhuhr</string>
+    <string name="preview_ashar">Asr</string>
+    <string name="preview_maghrib">Maghrib</string>
+    <string name="preview_isya">Isha</string>
+    <string name="preview_goal_read">Read 10 ayahs of Quran</string>
+    <string name="preview_goal_salat">Five daily prayers</string>
+    <string name="preview_goals_title">Today\'s goals</string>
+    <string name="preview_quote">Prayer changes the one who prays.</string>
+</resources>

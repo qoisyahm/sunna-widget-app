@@ -100,30 +100,30 @@ class NextPrayerWidget : GlanceAppWidget() {
                 val now = ZonedDateTime.now()
                 val next = PrayerCalculator.currentAndNext(loc.lat, loc.lon, now).second
                 val size = LocalSize.current
-                // Countdown grows with the widget so a big widget isn't mostly empty.
-                val digits = (minOf(size.height.value * 0.26f, size.width.value * 0.17f)).coerceIn(30f, 64f)
+                // Everything grows with the widget and sits as one centered block, so a 2x2 isn't half empty.
                 val wide = size.width >= 230.dp
+                val leftWidth = if (wide) size.width.value * 0.55f else size.width.value
+                val digits = minOf(size.height.value * 0.3f, (leftWidth - 32f) * 0.26f).coerceIn(30f, 72f)
 
-                Row(GlanceModifier.fillMaxSize()) {
-                    Column(GlanceModifier.defaultWeight().fillMaxHeight()) {
+                Row(GlanceModifier.fillMaxSize(), verticalAlignment = Alignment.CenterVertically) {
+                    Column(GlanceModifier.defaultWeight().fillMaxHeight(), verticalAlignment = Alignment.CenterVertically) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            PrayerIcon(next.prayer, c.accent, 16.dp)
+                            PrayerIcon(next.prayer, c.accent, 18.dp)
                             Spacer(GlanceModifier.width(6.dp))
-                            Text(lang.t("MENUJU", "NEXT"), style = TextStyle(color = c.mutedP, fontSize = 10.sp, fontWeight = FontWeight.Medium))
+                            Text(lang.t("MENUJU", "NEXT"), style = TextStyle(color = c.mutedP, fontSize = 12.sp, fontWeight = FontWeight.Medium))
                         }
                         Text(
                             next.prayer.label(lang),
-                            style = TextStyle(color = c.accentP, fontSize = (digits * 0.62f).coerceIn(20f, 34f).sp, fontWeight = FontWeight.Medium),
+                            style = TextStyle(color = c.accentP, fontSize = (digits * 0.7f).coerceIn(22f, 40f).sp, fontWeight = FontWeight.Medium),
                         )
-                        Spacer(GlanceModifier.defaultWeight())
                         AndroidRemoteViews(
                             countdownViews(context, next, now, c, digits),
-                            modifier = GlanceModifier.fillMaxWidth().height((digits * 1.25f).dp),
+                            modifier = GlanceModifier.fillMaxWidth().height((digits * 1.3f).dp),
                         )
                         Text(
                             "${clock.format(next.time)} \u00B7 ${loc.name}",
                             maxLines = 1,
-                            style = TextStyle(color = c.mutedP, fontSize = 11.sp),
+                            style = TextStyle(color = c.mutedP, fontSize = 13.sp),
                         )
                     }
                     if (wide) {

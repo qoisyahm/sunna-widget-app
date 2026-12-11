@@ -1,7 +1,6 @@
 package id.sunna.app.widget
 
 import android.content.Context
-import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
@@ -10,11 +9,10 @@ import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.provideContent
+import androidx.glance.layout.Alignment
 import androidx.glance.layout.Column
-import androidx.glance.layout.Spacer
+import androidx.glance.text.TextAlign
 import androidx.glance.layout.fillMaxSize
-import androidx.glance.text.FontFamily
-import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import id.sunna.app.data.QuoteRepository
@@ -33,27 +31,25 @@ class QuoteWidget : GlanceAppWidget() {
             val c = prefs.widgetTheme().colors()
             val quote = repo.quoteFor(LocalDate.now(), prefs.appLang())
             val size = LocalSize.current
-            val small = size.width < 200.dp || size.height < 100.dp
-            val fontSize = when {
-                small -> 15.sp
-                quote.length <= 45 -> 22.sp
-                quote.length <= 80 -> 19.sp
-                else -> 17.sp
+            // Text grows with the widget and shrinks for long quotes, so the frame is never mostly empty.
+            val lengthFactor = when {
+                quote.length <= 45 -> 1f
+                quote.length <= 80 -> 0.85f
+                else -> 0.72f
             }
+            val fontSize = (minOf(size.width.value * 0.08f, size.height.value * 0.2f) * lengthFactor).coerceIn(14f, 32f)
 
-            WidgetFrame(c, openApp(context)) {
-                Column(GlanceModifier.fillMaxSize()) {
-                    Text(
-                        "DAILY REMINDER",
-                        style = TextStyle(color = c.mutedP, fontSize = 10.sp, fontWeight = FontWeight.Medium),
-                    )
-                    Spacer(GlanceModifier.defaultWeight())
+            WidgetFrame(c, openApp(context), padding = 18) {
+                Column(
+                    GlanceModifier.fillMaxSize(),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
                     Text(
                         quote,
                         maxLines = 5,
-                        style = TextStyle(color = c.textP, fontSize = fontSize, fontFamily = Light),
+                        style = TextStyle(color = c.textP, fontSize = fontSize.sp, fontFamily = Light, textAlign = TextAlign.Center),
                     )
-                    Spacer(GlanceModifier.defaultWeight())
                 }
             }
         }

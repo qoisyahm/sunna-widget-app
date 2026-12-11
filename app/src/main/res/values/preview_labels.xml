@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text shown in the widget picker previews. Follows the phone language. -->
+<resources>
+    <string name="preview_next_label">MENUJU</string>
+    <string name="preview_next_prayer">Ashar</string>
+    <string name="preview_ayah_label">AYAT HARI INI</string>
+    <string name="preview_tasbih_round">putaran 1 · target 33</string>
+    <string name="preview_tasbih_tap">Ketuk untuk +1</string>
+    <string name="preview_subuh">Subuh</string>
+    <string name="preview_dzuhur">Dzuhur</string>
+    <string name="preview_ashar">Ashar</string>
+    <string name="preview_maghrib">Maghrib</string>
+    <string name="preview_isya">Isya</string>
+    <string name="preview_goal_read">Baca 10 ayat Quran</string>
+    <string name="preview_goal_salat">Salat 5 waktu</string>
+    <string name="preview_goals_title">Target hari ini</string>
+    <string name="preview_quote">Sabar. Semua datang tepat waktunya.</string>
+</resources>

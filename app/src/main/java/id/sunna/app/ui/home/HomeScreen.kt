@@ -92,7 +92,8 @@ fun HomeScreen(
             .verticalScroll(rememberScrollState())
             .padding(horizontal = 20.dp, vertical = 12.dp),
     ) {
-        Header(openSettings)
+        val userName by remember { SettingsRepository(context).userName }.collectAsState("")
+        Header(openSettings, userName)
         Spacer(Modifier.height(16.dp))
         val photo = heroFor(state.date)
         val heroPress = remember { MutableInteractionSource() }
@@ -136,9 +137,18 @@ fun HomeScreen(
 }
 
 @Composable
-private fun Header(openSettings: () -> Unit) {
+private fun Header(openSettings: () -> Unit, userName: String) {
     Row(Modifier.fillMaxWidth().padding(start = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text("SUNNA", style = MaterialTheme.typography.labelLarge.copy(letterSpacing = 6.sp), modifier = Modifier.weight(1f))
+        Column(Modifier.weight(1f)) {
+            Text("SUNNA", style = MaterialTheme.typography.labelLarge.copy(letterSpacing = 6.sp))
+            if (userName.isNotBlank()) {
+                Text(
+                    "Assalamu'alaikum, $userName",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+        }
         IconButton(onClick = openSettings) {
             Icon(painterResource(R.drawable.ic_settings), contentDescription = tr("Pengaturan", "Settings"))
         }
