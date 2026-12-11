@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "id.sunna.app"
+        applicationId = "app.project.sunna"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
