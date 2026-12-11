@@ -104,6 +104,10 @@ class NextPrayerWidget : GlanceAppWidget() {
                 val wide = size.width >= 230.dp
                 val leftWidth = if (wide) size.width.value * 0.55f else size.width.value
                 val digits = minOf(size.height.value * 0.3f, (leftWidth - 32f) * 0.26f).coerceIn(30f, 72f)
+                val nameSize = (digits * 0.7f).coerceIn(22f, 40f)
+                // Leftover height is spread between the lines, so a taller widget pushes the header up and the footer down.
+                val used = 18f + nameSize * 1.3f + digits * 1.3f + 18f + 32f
+                val gap = ((size.height.value - used) / 3.5f).coerceIn(4f, 22f).dp
 
                 Row(GlanceModifier.fillMaxSize(), verticalAlignment = Alignment.CenterVertically) {
                     Column(GlanceModifier.defaultWeight().fillMaxHeight(), verticalAlignment = Alignment.CenterVertically) {
@@ -112,14 +116,17 @@ class NextPrayerWidget : GlanceAppWidget() {
                             Spacer(GlanceModifier.width(6.dp))
                             Text(lang.t("MENUJU", "NEXT"), style = TextStyle(color = c.mutedP, fontSize = 12.sp, fontWeight = FontWeight.Medium))
                         }
+                        Spacer(GlanceModifier.height(gap / 2))
                         Text(
                             next.prayer.label(lang),
-                            style = TextStyle(color = c.accentP, fontSize = (digits * 0.7f).coerceIn(22f, 40f).sp, fontWeight = FontWeight.Medium),
+                            style = TextStyle(color = c.accentP, fontSize = nameSize.sp, fontWeight = FontWeight.Medium),
                         )
+                        Spacer(GlanceModifier.height(gap))
                         AndroidRemoteViews(
                             countdownViews(context, next, now, c, digits),
                             modifier = GlanceModifier.fillMaxWidth().height((digits * 1.3f).dp),
                         )
+                        Spacer(GlanceModifier.height(gap))
                         Text(
                             "${clock.format(next.time)} \u00B7 ${loc.name}",
                             maxLines = 1,

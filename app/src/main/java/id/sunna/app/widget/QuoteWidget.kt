@@ -11,6 +11,7 @@ import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.provideContent
 import androidx.glance.layout.Alignment
 import androidx.glance.layout.Column
+import androidx.glance.text.FontFamily
 import androidx.glance.text.TextAlign
 import androidx.glance.layout.fillMaxSize
 import androidx.glance.text.Text
@@ -37,7 +38,7 @@ class QuoteWidget : GlanceAppWidget() {
                 quote.length <= 80 -> 0.85f
                 else -> 0.72f
             }
-            val fontSize = (minOf(size.width.value * 0.08f, size.height.value * 0.2f) * lengthFactor).coerceIn(14f, 32f)
+            val fontSize = (minOf(size.width.value * 0.068f, size.height.value * 0.17f) * lengthFactor).coerceIn(13f, 27f)
 
             WidgetFrame(c, openApp(context), padding = 18) {
                 Column(
@@ -48,7 +49,7 @@ class QuoteWidget : GlanceAppWidget() {
                     Text(
                         quote,
                         maxLines = 5,
-                        style = TextStyle(color = c.textP, fontSize = fontSize.sp, fontFamily = Light, textAlign = TextAlign.Center),
+                        style = TextStyle(color = c.textP, fontSize = fontSize.sp, fontFamily = FontFamily.Serif, textAlign = TextAlign.Center),
                     )
                 }
             }

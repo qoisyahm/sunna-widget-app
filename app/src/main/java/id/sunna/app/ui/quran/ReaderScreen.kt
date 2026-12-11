@@ -128,7 +128,7 @@ private fun SurahHeader(latin: String, name: String, type: String, count: Int, a
         Text(name, style = TextStyle(fontFamily = arabic, fontSize = 34.sp, color = MaterialTheme.colorScheme.onSurface))
         Text(latin, style = MaterialTheme.typography.titleLarge)
         Spacer(Modifier.height(4.dp))
-        Label("$type · ${tr("$count ayat", "$count ayahs")}")
+        Label("$type · ${tr("$count ayat", "$count verses")}")
         if (basmalah != null) {
             Spacer(Modifier.height(20.dp))
             Text(

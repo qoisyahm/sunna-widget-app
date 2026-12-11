@@ -145,7 +145,7 @@ private fun SurahRow(s: Surah, arabic: androidx.compose.ui.text.font.FontFamily,
         Column(Modifier.weight(1f)) {
             Text(s.latin, style = MaterialTheme.typography.titleMedium)
             Text(
-                "${if (lang == id.sunna.app.data.AppLang.EN) s.en + " · " else ""}${s.typeLabel(lang)} · ${tr("${s.ayahs} ayat", "${s.ayahs} ayahs")}",
+                "${if (lang == id.sunna.app.data.AppLang.EN) s.en + " · " else ""}${s.typeLabel(lang)} · ${tr("${s.ayahs} ayat", "${s.ayahs} verses")}",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
