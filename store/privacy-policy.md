@@ -28,7 +28,7 @@ Kalau kebijakan ini berubah, versi terbaru akan dipasang di halaman yang sama de
 
 ## Kontak
 
-Pertanyaan soal privasi: [ISI EMAIL DEVELOPER]
+Pertanyaan soal privasi: qoisyahmad.f@gmail.com
 
 ---
 
@@ -42,4 +42,4 @@ SUNNA is a widget app for a daily ayah, prayer times and a tasbih counter. It ha
 
 **Settings and tasbih count** are stored only on the phone. They are included in Android's automatic backup to your Google account if backup is on, and are removed when you uninstall the app.
 
-SUNNA does not collect, sell or share personal data. Contact: [DEVELOPER EMAIL]
+SUNNA does not collect, sell or share personal data. Contact: qoisyahmad.f@gmail.com

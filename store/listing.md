@@ -1,7 +1,7 @@
 # Teks listing Play Store
 
 ## Nama app (maks 30)
-SUNNA: Ayat & Jadwal Salat
+SUNNA Widget App
 
 ## Deskripsi singkat (maks 80)
 Widget ayat harian, jadwal salat, countdown, dan tasbih. Offline, tanpa iklan.
@@ -47,5 +47,5 @@ No account, no ads, no tracking. Works offline.
 ## Checklist aset (folder store/)
 - [x] Ikon 512x512: graphics/icon-512.png
 - [x] Feature graphic 1024x500: graphics/feature-graphic-1024x500.png
-- [x] 5 screenshot HP 1080x2160: screenshots/
-- [ ] URL kebijakan privasi publik (lihat RELEASE.md)
+- [x] 5 screenshot HP 1080x1920 (9:16): screenshots/
+- [x] URL kebijakan privasi: https://qoisyahm.github.io/sunna-privacy/
