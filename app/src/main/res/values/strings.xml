@@ -5,9 +5,11 @@
     <string name="widget_next_prayer_label">Salat Berikutnya</string>
     <string name="widget_next_prayer_desc">Hitung mundur ke waktu salat berikutnya</string>
     <string name="widget_schedule_label">Jadwal Salat</string>
-    <string name="widget_schedule_desc">Waktu salat terdekat dalam satu baris</string>
+    <string name="widget_schedule_desc">Jadwal salat hari ini dengan ikon</string>
     <string name="widget_tasbih_label">Tasbih</string>
     <string name="widget_tasbih_desc">Ketuk untuk menambah hitungan</string>
     <string name="widget_quote_label">Daily Reminder</string>
     <string name="widget_quote_desc">Satu kalimat pengingat, ganti tiap hari</string>
+    <string name="widget_goals_label">Target Harian</string>
+    <string name="widget_goals_desc">Baca Quran, salat 5 waktu, dan dzikir hari ini</string>
 </resources>

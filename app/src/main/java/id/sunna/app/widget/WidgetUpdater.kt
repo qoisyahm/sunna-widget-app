@@ -44,6 +44,7 @@ object WidgetUpdater {
         SchedulePrayerWidget().updateAll(context)
         TasbihWidget().updateAll(context)
         QuoteWidget().updateAll(context)
+        GoalsWidget().updateAll(context)
     }
 
     suspend fun delayToNextEvent(context: Context, now: ZonedDateTime = ZonedDateTime.now()): Duration {

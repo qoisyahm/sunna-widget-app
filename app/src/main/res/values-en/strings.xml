@@ -4,9 +4,11 @@
     <string name="widget_next_prayer_label">Next Prayer</string>
     <string name="widget_next_prayer_desc">Countdown to the next prayer</string>
     <string name="widget_schedule_label">Prayer Times</string>
-    <string name="widget_schedule_desc">Upcoming prayer times in one row</string>
+    <string name="widget_schedule_desc">Today\'s prayer times with icons</string>
     <string name="widget_tasbih_label">Tasbih</string>
     <string name="widget_tasbih_desc">Tap to add to the count</string>
     <string name="widget_quote_label">Daily Reminder</string>
     <string name="widget_quote_desc">One short reminder, a new one every day</string>
+    <string name="widget_goals_label">Daily Goals</string>
+    <string name="widget_goals_desc">Quran reading, five prayers and dhikr today</string>
 </resources>

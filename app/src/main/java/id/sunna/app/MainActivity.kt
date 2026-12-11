@@ -57,6 +57,9 @@ import id.sunna.app.ui.salat.SalatScreen
 import id.sunna.app.ui.settings.SettingsScreen
 import id.sunna.app.ui.settings.SourcesScreen
 import id.sunna.app.ui.tasbih.TasbihScreen
+import id.sunna.app.ui.quran.QuranScreen
+import id.sunna.app.ui.quran.ReaderScreen
+import kotlinx.coroutines.flow.first
 import id.sunna.app.ui.theme.SunnaTheme
 import id.sunna.app.ui.theme.Motion
 import id.sunna.app.ui.theme.pressScale
@@ -75,8 +78,8 @@ import id.sunna.app.widget.WidgetUpdater
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 
-private enum class Tab(val label: String, val en: String) { BERANDA("Beranda", "Home"), SALAT("Salat", "Prayer"), TASBIH("Tasbih", "Tasbih") }
-private enum class Page { TABS, SETTINGS, SOURCES }
+private enum class Tab(val label: String, val en: String) { BERANDA("Beranda", "Home"), QURAN("Quran", "Quran"), SALAT("Salat", "Prayer"), TASBIH("Tasbih", "Tasbih") }
+private enum class Page { TABS, READER, SETTINGS, SOURCES }
 
 class MainActivity : ComponentActivity() {
     // Tab asked for by a widget tap; the timestamp makes a repeated tap count again.
@@ -104,6 +107,9 @@ class MainActivity : ComponentActivity() {
         const val TAB_BERANDA = "beranda"
         const val TAB_SALAT = "salat"
         const val TAB_TASBIH = "tasbih"
+        const val TAB_QURAN = "quran"
+        /** Opens the reader at the saved spot. */
+        const val TAB_CONTINUE = "continue"
     }
 }
 
@@ -149,11 +155,22 @@ private fun Root(requested: Pair<String, Long>?) {
 private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
     var tab by rememberSaveable { mutableStateOf(Tab.BERANDA) }
     var page by rememberSaveable { mutableStateOf(Page.TABS) }
+    var readerSurah by rememberSaveable { mutableStateOf(1) }
+    var readerAyah by rememberSaveable { mutableStateOf(1) }
+    val context = LocalContext.current
+    val openReader: (Int, Int) -> Unit = { s, a -> readerSurah = s; readerAyah = a; page = Page.READER }
     LaunchedEffect(requested) {
         val target = when (requested?.first) {
             MainActivity.TAB_SALAT -> Tab.SALAT
             MainActivity.TAB_TASBIH -> Tab.TASBIH
             MainActivity.TAB_BERANDA -> Tab.BERANDA
+            MainActivity.TAB_QURAN -> Tab.QURAN
+            MainActivity.TAB_CONTINUE -> {
+                val r = SettingsRepository(context).reading.first()
+                tab = Tab.QURAN
+                if (r.surah > 0) openReader(r.surah, r.ayah) else page = Page.TABS
+                return@LaunchedEffect
+            }
             else -> return@LaunchedEffect
         }
         tab = target
@@ -178,6 +195,9 @@ private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
             when (p) {
                 Page.SETTINGS -> SettingsScreen(prayerVm, onBack = { page = Page.TABS }, openSources = { page = Page.SOURCES })
                 Page.SOURCES -> SourcesScreen(onBack = { page = Page.SETTINGS })
+                Page.READER -> androidx.compose.runtime.key(readerSurah) {
+                    ReaderScreen(readerSurah, readerAyah, onBack = { page = Page.TABS }, openSurah = { readerSurah = it; readerAyah = 1 })
+                }
                 Page.TABS -> AnimatedContent(
                     tab,
                     transitionSpec = {
@@ -187,7 +207,8 @@ private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
                     label = "tab",
                 ) { t ->
                     when (t) {
-                        Tab.BERANDA -> HomeScreen(prayerVm, openSalat = { tab = Tab.SALAT }, openSettings = { page = Page.SETTINGS })
+                        Tab.BERANDA -> HomeScreen(prayerVm, openSalat = { tab = Tab.SALAT }, openSettings = { page = Page.SETTINGS }, openReader = openReader)
+                        Tab.QURAN -> QuranScreen(openReader)
                         Tab.SALAT -> SalatScreen(prayerVm)
                         Tab.TASBIH -> TasbihScreen()
                     }

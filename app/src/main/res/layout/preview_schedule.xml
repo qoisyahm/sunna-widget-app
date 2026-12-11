@@ -3,42 +3,51 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_preview_bg"
-    android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:padding="12dp">
-    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-        android:gravity="center_horizontal" android:orientation="vertical">
+    android:padding="6dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
+            android:src="@drawable/ic_prayer_subuh" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Subuh" android:textColor="#9A9DA3" android:textSize="11sp" />
+            android:text="Subuh" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-light" android:text="04.03" android:textColor="#EDEEF0" android:textSize="18sp" />
+            android:fontFamily="sans-serif-light" android:text="04.03" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
-    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-        android:gravity="center_horizontal" android:orientation="vertical">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
+            android:src="@drawable/ic_prayer_dzuhur" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Dzuhur" android:textColor="#9A9DA3" android:textSize="11sp" />
+            android:text="Dzuhur" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-light" android:text="11.44" android:textColor="#EDEEF0" android:textSize="18sp" />
+            android:fontFamily="sans-serif-light" android:text="11.44" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
-    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-        android:gravity="center_horizontal" android:orientation="vertical">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:background="@drawable/widget_preview_now"
+        android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
+            android:src="@drawable/ic_prayer_ashar" android:tint="#8CC2AC" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Ashar" android:textColor="#8CC2AC" android:textSize="11sp" />
+            android:text="Ashar" android:textColor="#EDEEF0" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="15.11" android:textColor="#8CC2AC" android:textSize="18sp" android:textStyle="bold" />
+            android:fontFamily="sans-serif-medium" android:text="15.11" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
-    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-        android:gravity="center_horizontal" android:orientation="vertical">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
+            android:src="@drawable/ic_prayer_maghrib" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Maghrib" android:textColor="#9A9DA3" android:textSize="11sp" />
+            android:text="Maghrib" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-light" android:text="18.00" android:textColor="#EDEEF0" android:textSize="18sp" />
+            android:fontFamily="sans-serif-light" android:text="18.00" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
-    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
-        android:gravity="center_horizontal" android:orientation="vertical">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:gravity="center" android:orientation="vertical">
+        <ImageView android:layout_width="22dp" android:layout_height="22dp" android:layout_marginBottom="6dp"
+            android:src="@drawable/ic_prayer_isya" android:tint="#9A9DA3" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:text="Isya" android:textColor="#9A9DA3" android:textSize="11sp" />
+            android:text="Isya" android:textColor="#9A9DA3" android:textSize="12sp" />
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-light" android:text="19.16" android:textColor="#EDEEF0" android:textSize="18sp" />
+            android:fontFamily="sans-serif-light" android:text="19.16" android:textColor="#EDEEF0" android:textSize="20sp" />
     </LinearLayout>
 </LinearLayout>

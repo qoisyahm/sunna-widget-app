@@ -30,6 +30,7 @@ import id.sunna.app.ui.LocalLang
 import id.sunna.app.ui.settings.Options
 import id.sunna.app.ui.tr
 import id.sunna.app.widget.AyahWidgetReceiver
+import id.sunna.app.widget.GoalsWidgetReceiver
 import id.sunna.app.widget.NextPrayerWidgetReceiver
 import id.sunna.app.widget.QuoteWidgetReceiver
 import id.sunna.app.widget.SchedulePrayerWidgetReceiver
@@ -40,7 +41,8 @@ import kotlinx.coroutines.launch
 private val widgets = listOf(
     Triple("Ayat Harian" to "Daily Ayah", "4×2", AyahWidgetReceiver::class.java),
     Triple("Salat Berikutnya" to "Next Prayer", "2×2", NextPrayerWidgetReceiver::class.java),
-    Triple("Jadwal Salat" to "Prayer Times", "4×1", SchedulePrayerWidgetReceiver::class.java),
+    Triple("Jadwal Salat" to "Prayer Times", "4×2", SchedulePrayerWidgetReceiver::class.java),
+    Triple("Target Harian" to "Daily Goals", "4×2", GoalsWidgetReceiver::class.java),
     Triple("Tasbih" to "Tasbih", "2×2", TasbihWidgetReceiver::class.java),
     Triple("Daily Reminder" to "Daily Reminder", "4×2", QuoteWidgetReceiver::class.java),
 )

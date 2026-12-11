@@ -28,6 +28,9 @@ import androidx.compose.ui.res.painterResource
 import id.sunna.app.R
 import id.sunna.app.data.AyahSize
 import id.sunna.app.data.SettingsRepository
+import id.sunna.app.data.ReadingProgress
+import id.sunna.app.data.QuranRepository
+import id.sunna.app.ui.quran.ContinueCard
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
@@ -68,13 +71,20 @@ fun longDate(date: LocalDate): String =
     DateTimeFormatter.ofPattern("EEEE, d MMMM yyyy", LocalLang.current.locale).format(date)
 
 @Composable
-fun HomeScreen(prayerVm: PrayerViewModel, openSalat: () -> Unit, openSettings: () -> Unit, vm: HomeViewModel = viewModel()) {
+fun HomeScreen(
+    prayerVm: PrayerViewModel,
+    openSalat: () -> Unit,
+    openSettings: () -> Unit,
+    openReader: (Int, Int) -> Unit,
+    vm: HomeViewModel = viewModel(),
+) {
     val context = LocalContext.current
     val ayahSize by remember { SettingsRepository(context).ayahSize }.collectAsState(AyahSize.SEDANG)
     val arabicFont by remember { SettingsRepository(context).arabicFont }.collectAsState(ArabicFontChoice.SCHEHERAZADE_NEW)
     LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { vm.refresh() }
     val state by vm.state.collectAsStateWithLifecycle()
     val prayer by prayerVm.state.collectAsStateWithLifecycle()
+    val reading by remember { SettingsRepository(context).reading }.collectAsState(ReadingProgress(0, 0))
 
     Column(
         Modifier
@@ -109,6 +119,13 @@ fun HomeScreen(prayerVm: PrayerViewModel, openSalat: () -> Unit, openSettings: (
         }
         Spacer(Modifier.height(12.dp))
         state.ayah?.let { Box(Modifier.enter(110)) { AyahCard(it, ayahSize.scale, arabicFont.family()) } }
+        Spacer(Modifier.height(12.dp))
+        val s = if (reading.surah > 0) reading.surah else 1
+        ContinueCard(remember(s) { QuranRepository.surah(context, s) }, reading.ayah, Modifier.enter(160)) {
+            openReader(s, reading.ayah.coerceAtLeast(1))
+        }
+        Spacer(Modifier.height(12.dp))
+        GoalsCard(Modifier.enter(200))
         Spacer(Modifier.height(20.dp))
         Label(
             tr("Ayat berganti setiap pukul 00.00", "A new ayah every day at 00.00"),

@@ -76,6 +76,7 @@ fun SettingsScreen(prayerVm: PrayerViewModel, onBack: () -> Unit, openSources: (
     val appTheme by repo.appTheme.collectAsState(AppTheme.SISTEM)
     val ayahSize by repo.ayahSize.collectAsState(AyahSize.SEDANG)
     val arabicFont by repo.arabicFont.collectAsState(ArabicFontChoice.SCHEHERAZADE_NEW)
+    val goals by repo.goals.collectAsState(id.sunna.app.data.DailyGoals(0, 10, 0, 100, 0))
     val lang = LocalLang.current
     val location by remember { LocationRepository(context).location }.collectAsState(null)
     var picking by remember { mutableStateOf(false) }
@@ -102,6 +103,14 @@ fun SettingsScreen(prayerVm: PrayerViewModel, onBack: () -> Unit, openSources: (
         Options(tr("Tema app", "App theme"), AppTheme.entries, appTheme, { lang.t(it.label, it.en) }) { scope.launch { repo.setAppTheme(it) } }
         Options(tr("Ukuran teks ayat", "Ayah text size"), AyahSize.entries, ayahSize, { lang.t(it.label, it.en) }) { scope.launch { repo.setAyahSize(it) } }
         ArabicFontPicker(arabicFont) { scope.launch { repo.setArabicFont(it) } }
+
+        Section(tr("TARGET HARIAN", "DAILY GOALS"))
+        Options(tr("Baca Quran (ayat per hari)", "Quran reading (ayahs a day)"), listOf(5, 10, 20, 50), goals.readGoal, { "$it" }) {
+            scope.launch { repo.setReadGoal(it); WidgetUpdater.refreshNow(context) }
+        }
+        Options(tr("Dzikir (hitungan tasbih per hari)", "Dhikr (tasbih count a day)"), listOf(33, 100, 300, 1000), goals.dhikrGoal, { "$it" }) {
+            scope.launch { repo.setDhikrGoal(it); WidgetUpdater.refreshNow(context) }
+        }
 
         Spacer(Modifier.height(8.dp))
         WidgetSection()
