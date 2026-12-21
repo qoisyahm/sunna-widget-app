@@ -13,7 +13,7 @@ AYAT HARIAN
 Satu ayat pilihan tiap hari, lengkap dengan teks Arab, terjemahan Kemenag RI (Indonesia) atau Pickthall (Inggris), dan rujukan surah. Ayat yang sama tampil di app dan semua widget.
 
 BACA AL-QUR'AN
-114 surah dengan teks Arab dan terjemahan Indonesia atau Inggris. Cari surah dan lanjutkan membaca dari terakhir kali berhenti.
+114 surah dengan teks Arab dan terjemahan Indonesia atau Inggris. Cari surah, lanjutkan membaca dari terakhir kali berhenti, dan putar murottal Mishary Alafasy per ayat atau satu surah penuh.
 
 JADWAL SALAT
 Dihitung langsung di HP dengan parameter Kemenag RI (Subuh 20°, Isya 18°). Pakai lokasi perkiraan atau pilih kota sendiri. Countdown ke waktu salat berikutnya.
@@ -31,7 +31,7 @@ PILIHAN TAMPILAN
 Bahasa Indonesia atau Inggris, tema terang atau gelap, enam font Arab.
 
 PRIVASI
-Tanpa akun dan tanpa pelacakan. Semua fitur jalan offline.
+Tanpa akun dan tanpa pelacakan. Semua fitur jalan offline, kecuali audio murottal yang di-stream.
 
 Sumber teks dan lisensi lengkap ada di halaman Sumber Data dalam app.
 
