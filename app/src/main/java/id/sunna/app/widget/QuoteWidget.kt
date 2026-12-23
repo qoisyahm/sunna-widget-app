@@ -26,11 +26,10 @@ class QuoteWidget : GlanceAppWidget() {
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         val initial = initialPrefs(context)
-        val repo = QuoteRepository(context)
         provideContent {
             val prefs = rememberPrefs(context, initial)
             val c = prefs.widgetTheme().colors()
-            val quote = repo.quoteFor(LocalDate.now(), prefs.appLang())
+            val quote = QuoteRepository.quoteFor(LocalDate.now(), prefs.appLang(), prefs)
             val size = LocalSize.current
             // Text grows with the widget and shrinks for long quotes, so the frame is never mostly empty.
             val lengthFactor = when {

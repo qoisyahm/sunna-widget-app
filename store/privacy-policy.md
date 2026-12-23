@@ -16,13 +16,15 @@ Kamu juga bisa memilih kota dari daftar tanpa memberi izin lokasi sama sekali.
 
 **Audio murottal.** Kalau kamu menekan tombol putar di halaman baca Quran, SUNNA memutar murottal Mishary Rashid Alafasy langsung dari everyayah.com. Seperti saat membuka situs web biasa, server itu menerima alamat IP HP kamu dan nomor ayat yang diputar. SUNNA tidak mengirim data lain dan tidak menyimpan riwayat putar. Fitur lain tetap jalan tanpa internet.
 
+**Fitur AI (opsional).** Kalau kamu memakai fitur AI, yaitu cerita "apa yang ingin kamu perbaiki" saat pertama membuka aplikasi dan chat asisten SUNNA AI, teks yang kamu tulis dikirim ke Google (Gemini API melalui Firebase AI Logic) untuk dibuatkan jawaban. Bersama permintaan itu, Firebase App Check memeriksa bahwa aplikasinya asli. SUNNA tidak punya server. Percakapan hilang saat aplikasi ditutup, kecuali 20 jawaban terakhir untuk pertanyaan pembuka yang disimpan di HP paling lama 30 hari supaya pertanyaan yang sama tidak perlu dikirim lagi. Tema fokus, catatan yang kamu tulis, dan kalimat pengingat juga disimpan di HP. SUNNA memakai Gemini API versi gratis: Google boleh memakai teks dan jawabannya untuk mengembangkan produknya, dan peninjau manusia bisa membacanya setelah dilepas dari akun pengembang. Selebihnya mengikuti ketentuan Gemini API dan kebijakan privasi Google. Kalau widget Daily Reminder dipasang, tema fokus dan catatanmu juga dikirim sekitar sebulan sekali, atau saat tema diganti, untuk menulis kalimat baru. Jangan tulis data pribadi sensitif di chat. Fitur ini tidak wajib dipakai.
+
 ## Data yang tidak dikumpulkan
 
-SUNNA tidak mengumpulkan, menjual, atau membagikan data pribadi. Tidak ada nama, email, nomor HP, kontak, foto, atau riwayat penggunaan yang dikirim ke luar HP.
+SUNNA tidak menjual data pribadi. Tidak ada nama, email, nomor HP, kontak, foto, atau riwayat penggunaan yang dikirim ke luar HP, selain yang dijelaskan di atas.
 
 ## Anak-anak
 
-SUNNA tidak ditujukan khusus untuk anak di bawah 13 tahun dan tidak mengumpulkan data dari siapa pun.
+SUNNA ditujukan untuk pengguna berusia 18 tahun ke atas.
 
 ## Perubahan
 
@@ -46,4 +48,6 @@ SUNNA is a widget app for a daily verse, prayer times and a tasbih counter. It h
 
 **Recitation audio.** When you tap play in the Quran reader, SUNNA streams Mishary Rashid Alafasy's recitation from everyayah.com. As with opening any website, that server receives your phone's IP address and which verse is played. SUNNA sends nothing else and keeps no listening history. Everything else works without internet.
 
-SUNNA does not collect, sell or share personal data. Contact: qoisyahmad.f@gmail.com
+**AI features (optional).** If you use the AI features (the "what would you like to improve" note on first launch and the SUNNA AI assistant chat), the text you write is sent to Google (the Gemini API through Firebase AI Logic) to generate a reply, and Firebase App Check verifies the app is genuine. SUNNA has no server. The chat is cleared when the app closes, except the last 20 answers to opening questions, which stay on the phone for up to 30 days so the same question doesn't have to be sent again. Your focus themes, your note and reminder lines are also stored on the phone. SUNNA uses the no-cost Gemini API: Google may use the text and the replies to develop its products, and human reviewers may read them after they are disconnected from the developer's account. Otherwise the Gemini API terms and Google's privacy policy apply. If the Daily Reminder widget is on your home screen, your focus themes and note are also sent about once a month, or when you change themes, to write new lines. Avoid writing sensitive personal details in the chat. These features are optional.
+
+SUNNA does not sell personal data, and nothing leaves the phone other than what is described above. It is intended for users aged 18 and over. Contact: qoisyahmad.f@gmail.com

@@ -2,6 +2,7 @@
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
     android:description="@string/widget_next_prayer_desc"
     android:initialLayout="@layout/glance_default_loading_layout"
+    android:previewImage="@drawable/widget_preview_next_prayer"
     android:previewLayout="@layout/preview_next_prayer"
     android:minWidth="110dp"
     android:minHeight="110dp"

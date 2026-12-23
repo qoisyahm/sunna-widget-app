@@ -1,29 +1,32 @@
 package id.sunna.app.data
 
-import android.content.Context
-import kotlinx.serialization.Serializable
-import kotlinx.serialization.json.Json
+import androidx.datastore.preferences.core.Preferences
 import java.time.LocalDate
 
-@Serializable
-private data class QuoteFile(val en: List<String>, val id: List<String>)
-
 /**
- * "Daily Reminder" lines from assets/quotes.json. Written by the team, never attributed to anyone.
- * Same rotation rule as the daily ayah (different seed), so app and widget agree on the date.
+ * Lines for the quote widget. They are written by the assistant in batches (see widget/QuoteWorker)
+ * and kept on the phone, so the widget itself never needs a connection.
  */
-class QuoteRepository(private val context: Context) {
+object QuoteRepository {
+    /** Shown only until the first batch arrives (new install with no connection). */
+    private val starter = mapOf(
+        AppLang.EN to listOf(
+            "Have sabr, everything will come in the right time.",
+            "Sabr can be a painful test, with a beautiful result.",
+            "You may lose everything in this dunya, but never lose your connection with Allah.",
+            "Prayer changes the one who prays.",
+        ),
+        AppLang.ID to listOf(
+            "Sabar. Semua datang tepat waktunya.",
+            "Sabar itu ujian yang pahit, dengan akhir yang indah.",
+            "Dunia boleh hilang semua, asal jangan hubunganmu dengan Allah.",
+            "Salat mengubah orang yang mengerjakannya.",
+        ),
+    )
 
-    private val file: QuoteFile by lazy {
-        context.assets.open("quotes.json").bufferedReader().use {
-            Json { ignoreUnknownKeys = true }.decodeFromString<QuoteFile>(it.readText())
-        }
+    /** One line a day, in order from the day the batch was written, so nothing repeats before it is used up. */
+    fun quoteFor(date: LocalDate, lang: AppLang, prefs: Preferences): String {
+        val list = prefs.reminders(lang).ifEmpty { starter.getValue(lang) }
+        return list[Math.floorMod(date.toEpochDay() - prefs.quotesDay(), list.size.toLong()).toInt()]
     }
-
-    fun quoteFor(date: LocalDate, lang: AppLang): String {
-        val list = if (lang == AppLang.EN) file.en else file.id
-        return list[DailyAyah.shuffledOrder(list.size, SEED)[Math.floorMod(date.toEpochDay(), list.size.toLong()).toInt()]]
-    }
-
-    private companion object { const val SEED = 7_861_204L }
 }

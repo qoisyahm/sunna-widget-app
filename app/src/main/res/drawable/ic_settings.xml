@@ -1,19 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Two slider lines: a quiet settings mark that fits the minimal style. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
     <path
-        android:pathData="M3,8H21M3,16H21"
-        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
         android:strokeColor="#FF000000"
-        android:strokeLineCap="round" />
+        android:strokeWidth="1.7"
+        android:strokeLineJoin="round"
+        android:pathData="M10.19,5.24L10.53,2.72L13.47,2.72L13.81,5.24L15.50,5.94L17.53,4.40L19.60,6.47L18.06,8.50L18.76,10.19L21.28,10.53L21.28,13.47L18.76,13.81L18.06,15.50L19.60,17.53L17.53,19.60L15.50,18.06L13.81,18.76L13.47,21.28L10.53,21.28L10.19,18.76L8.50,18.06L6.47,19.60L4.40,17.53L5.94,15.50L5.24,13.81L2.72,13.47L2.72,10.53L5.24,10.19L5.94,8.50L4.40,6.47L6.47,4.40L8.50,5.94z" />
     <path
-        android:fillColor="#FF000000"
-        android:pathData="M15,8m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
-    <path
-        android:fillColor="#FF000000"
-        android:pathData="M9,16m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.7"
+        android:pathData="M12,12m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
 </vector>

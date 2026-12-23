@@ -28,4 +28,5 @@ private val themesEn = mapOf(
     "dzikir" to "Dhikr", "harapan" to "Hope", "ibadah" to "Worship", "ilmu" to "Knowledge",
     "jiwa" to "Soul", "rezeki" to "Provision", "sabar" to "Patience", "syukur" to "Gratitude",
     "takwa" to "Taqwa", "tauhid" to "Tawhid", "tawakal" to "Tawakkul",
+    "salat" to "Prayer", "taubat" to "Repentance", "keluarga" to "Family",
 )

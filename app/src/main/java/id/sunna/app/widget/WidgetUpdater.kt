@@ -12,6 +12,7 @@ import androidx.work.WorkerParameters
 import id.sunna.app.data.LocationRepository
 import id.sunna.app.data.PrayerCalculator
 import id.sunna.app.data.SettingsRepository
+import id.sunna.app.notify.SalatNotifier
 import kotlinx.coroutines.flow.first
 import java.time.Duration
 import java.time.ZonedDateTime
@@ -60,6 +61,9 @@ object WidgetUpdater {
 class WidgetRefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
         WidgetUpdater.redrawAll(applicationContext)
+        // Same moments that move the widgets (salat times, midnight, location or clock change) re-arm the alarm.
+        SalatNotifier.scheduleNext(applicationContext)
+        QuoteWorker.enqueueIfNeeded(applicationContext)
         WidgetUpdater.enqueue(applicationContext, WidgetUpdater.delayToNextEvent(applicationContext))
         return Result.success()
     }
@@ -68,8 +72,11 @@ class WidgetRefreshWorker(context: Context, params: WorkerParameters) : Coroutin
 /** Manual clock or timezone change: the scheduled delay is now wrong, so redraw and reschedule. */
 class TimeChangeReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        // Only the two protected system broadcasts registered in the manifest.
-        if (intent.action == Intent.ACTION_TIME_CHANGED || intent.action == Intent.ACTION_TIMEZONE_CHANGED) {
+        // Only the protected system broadcasts registered in the manifest. Alarms are cleared on reboot.
+        if (intent.action == Intent.ACTION_TIME_CHANGED || intent.action == Intent.ACTION_TIMEZONE_CHANGED ||
+            intent.action == Intent.ACTION_BOOT_COMPLETED || intent.action == Intent.ACTION_MY_PACKAGE_REPLACED ||
+            intent.action == "android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"
+        ) {
             WidgetUpdater.refreshNow(context)
         }
     }

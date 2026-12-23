@@ -1,0 +1,982 @@
+[
+ {
+  "id": 2043,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 43,
+  "arabic": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+  "translationId": "Dan dirikanlah shalat, tunaikanlah zakat dan ruku'lah beserta orang-orang yang ruku'.",
+  "translationEn": "Establish worship, pay the poor-due, and bow your heads with those who bow (in worship).",
+  "theme": "salat"
+ },
+ {
+  "id": 2045,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 45,
+  "arabic": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَـٰشِعِينَ",
+  "translationId": "Jadikanlah sabar dan shalat sebagai penolongmu. Dan sesungguhnya yang demikian itu sungguh berat, kecuali bagi orang-orang yang khusyu',",
+  "translationEn": "Seek help in patience and prayer; and truly it is hard save for the humble-minded,",
+  "theme": "salat"
+ },
+ {
+  "id": 2153,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 153,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+  "translationId": "Hai orang-orang yang beriman, jadikanlah sabar dan shalat sebagai penolongmu, sesungguhnya Allah beserta orang-orang yang sabar.",
+  "translationEn": "O ye who believe! Seek help in steadfastness and prayer. Lo! Allah is with the steadfast.",
+  "theme": "salat"
+ },
+ {
+  "id": 2238,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 238,
+  "arabic": "حَـٰفِظُوا۟ عَلَى ٱلصَّلَوَٰتِ وَٱلصَّلَوٰةِ ٱلْوُسْطَىٰ وَقُومُوا۟ لِلَّهِ قَـٰنِتِينَ",
+  "translationId": "Peliharalah semua shalat(mu), dan (peliharalah) shalat wusthaa. Berdirilah untuk Allah (dalam shalatmu) dengan khusyu'.",
+  "translationEn": "Be guardians of your prayers, and of the midmost prayer, and stand up with devotion to Allah.",
+  "theme": "salat"
+ },
+ {
+  "id": 14040,
+  "surah": 14,
+  "surahName": "Ibrahim",
+  "ayah": 40,
+  "arabic": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
+  "translationId": "Ya Tuhanku, jadikanlah aku dan anak cucuku orang-orang yang tetap mendirikan shalat, ya Tuhan kami, perkenankanlah doaku.",
+  "translationEn": "My Lord! Make me to establish proper worship, and some of my posterity (also); our Lord! and accept my prayer.",
+  "theme": "salat"
+ },
+ {
+  "id": 17078,
+  "surah": 17,
+  "surahName": "Al-Israa",
+  "ayah": 78,
+  "arabic": "أَقِمِ ٱلصَّلَوٰةَ لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ وَقُرْءَانَ ٱلْفَجْرِ ۖ إِنَّ قُرْءَانَ ٱلْفَجْرِ كَانَ مَشْهُودًا",
+  "translationId": "Dirikanlah shalat dari sesudah matahari tergelincir sampai gelap malam dan (dirikanlah pula shalat) subuh. Sesungguhnya shalat subuh itu disaksikan (oleh malaikat).",
+  "translationEn": "Establish worship at the going down of the sun until the dark of night, and (the recital of) the Qur'an at dawn. Lo! (the recital of) the Qur'an at dawn is ever witnessed.",
+  "theme": "salat"
+ },
+ {
+  "id": 17079,
+  "surah": 17,
+  "surahName": "Al-Israa",
+  "ayah": 79,
+  "arabic": "وَمِنَ ٱلَّيْلِ فَتَهَجَّدْ بِهِۦ نَافِلَةً لَّكَ عَسَىٰٓ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا",
+  "translationId": "Dan pada sebahagian malam hari bersembahyang tahajudlah kamu sebagai suatu ibadah tambahan bagimu; mudah-mudahan Tuhan-mu mengangkat kamu ke tempat yang terpuji.",
+  "translationEn": "And some part of the night awake for it, a largess for thee. It may be that thy Lord will raise thee to a praised estate.",
+  "theme": "salat"
+ },
+ {
+  "id": 20014,
+  "surah": 20,
+  "surahName": "Taa-Haa",
+  "ayah": 14,
+  "arabic": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+  "translationId": "Sesungguhnya Aku ini adalah Allah, tidak ada Tuhan (yang hak) selain Aku, maka sembahlah Aku dan dirikanlah shalat untuk mengingat Aku.",
+  "translationEn": "Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
+  "theme": "salat"
+ },
+ {
+  "id": 24056,
+  "surah": 24,
+  "surahName": "An-Noor",
+  "ayah": 56,
+  "arabic": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَأَطِيعُوا۟ ٱلرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+  "translationId": "Dan dirikanlah sembahyang, tunaikanlah zakat, dan taatlah kepada rasul, supaya kamu diberi rahmat.",
+  "translationEn": "Establish worship and pay the poor-due and obey the messenger, that haply ye may find mercy.",
+  "theme": "salat"
+ },
+ {
+  "id": 70034,
+  "surah": 70,
+  "surahName": "Al-Ma'aarij",
+  "ayah": 34,
+  "arabic": "وَٱلَّذِينَ هُمْ عَلَىٰ صَلَاتِهِمْ يُحَافِظُونَ",
+  "translationId": "Dan orang-orang yang memelihara shalatnya.",
+  "translationEn": "And those who are attentive at their worship.",
+  "theme": "salat"
+ },
+ {
+  "id": 2110,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 110,
+  "arabic": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ",
+  "translationId": "Dan dirikanlah shalat dan tunaikanlah zakat. Dan kebaikan apa saja yang kamu usahakan bagi dirimu, tentu kamu akan mendapat pahala nya pada sisi Allah. Sesungguhnya Alah Maha Melihat apa-apa yang kamu kerjakan.",
+  "translationEn": "Establish worship, and pay the poor-due; and whatever of good ye send before (you) for your souls, ye will find it with Allah. Lo! Allah is Seer of what ye do.",
+  "theme": "salat"
+ },
+ {
+  "id": 62009,
+  "surah": 62,
+  "surahName": "Al-Jumu'a",
+  "ayah": 9,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نُودِىَ لِلصَّلَوٰةِ مِن يَوْمِ ٱلْجُمُعَةِ فَٱسْعَوْا۟ إِلَىٰ ذِكْرِ ٱللَّهِ وَذَرُوا۟ ٱلْبَيْعَ ۚ ذَٰلِكُمْ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ",
+  "translationId": "Hai orang-orang beriman, apabila diseru untuk menunaikan shalat Jum'at, maka bersegeralah kamu kepada mengingat Allah dan tinggalkanlah jual beli. Yang demikian itu lebih baik bagimu jika kamu mengetahui.",
+  "translationEn": "O ye who believe! When the call is heard for the prayer of the day of congregation, haste unto remembrance of Allah and leave your trading. That is better for you if ye did but know.",
+  "theme": "salat"
+ },
+ {
+  "id": 2153,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 153,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+  "translationId": "Hai orang-orang yang beriman, jadikanlah sabar dan shalat sebagai penolongmu, sesungguhnya Allah beserta orang-orang yang sabar.",
+  "translationEn": "O ye who believe! Seek help in steadfastness and prayer. Lo! Allah is with the steadfast.",
+  "theme": "sabar"
+ },
+ {
+  "id": 2155,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 155,
+  "arabic": "وَلَنَبْلُوَنَّكُم بِشَىْءٍ مِّنَ ٱلْخَوْفِ وَٱلْجُوعِ وَنَقْصٍ مِّنَ ٱلْأَمْوَٰلِ وَٱلْأَنفُسِ وَٱلثَّمَرَٰتِ ۗ وَبَشِّرِ ٱلصَّـٰبِرِينَ",
+  "translationId": "Dan sungguh akan Kami berikan cobaan kepadamu, dengan sedikit ketakutan, kelaparan, kekurangan harta, jiwa dan buah-buahan. Dan berikanlah berita gembira kepada orang-orang yang sabar.",
+  "translationEn": "And surely We shall try you with something of fear and hunger, and loss of wealth and lives and crops; but give glad tidings to the steadfast,",
+  "theme": "sabar"
+ },
+ {
+  "id": 2045,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 45,
+  "arabic": "وَٱسْتَعِينُوا۟ بِٱلصَّبْرِ وَٱلصَّلَوٰةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى ٱلْخَـٰشِعِينَ",
+  "translationId": "Jadikanlah sabar dan shalat sebagai penolongmu. Dan sesungguhnya yang demikian itu sungguh berat, kecuali bagi orang-orang yang khusyu',",
+  "translationEn": "Seek help in patience and prayer; and truly it is hard save for the humble-minded,",
+  "theme": "sabar"
+ },
+ {
+  "id": 3200,
+  "surah": 3,
+  "surahName": "Aal-i-Imraan",
+  "ayah": 200,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱصْبِرُوا۟ وَصَابِرُوا۟ وَرَابِطُوا۟ وَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+  "translationId": "Hai orang-orang yang beriman, bersabarlah kamu dan kuatkanlah kesabaranmu dan tetaplah bersiap siaga (di perbatasan negerimu) dan bertakwalah kepada Allah, supaya kamu beruntung.",
+  "translationEn": "O ye who believe! Endure, outdo all others in endurance, be ready, and observe your duty to Allah, in order that ye may succeed.",
+  "theme": "sabar"
+ },
+ {
+  "id": 16127,
+  "surah": 16,
+  "surahName": "An-Nahl",
+  "ayah": 127,
+  "arabic": "وَٱصْبِرْ وَمَا صَبْرُكَ إِلَّا بِٱللَّهِ ۚ وَلَا تَحْزَنْ عَلَيْهِمْ وَلَا تَكُ فِى ضَيْقٍ مِّمَّا يَمْكُرُونَ",
+  "translationId": "Bersabarlah (hai Muhammad) dan tiadalah kesabaranmu itu melainkan dengan pertolongan Allah dan janganlah kamu bersedih hati terhadap (kekafiran) mereka dan janganlah kamu bersempit dada terhadap apa yang mereka tipu dayakan.",
+  "translationEn": "Endure thou patiently (O Muhammad). Thine endurance is only by (the help of) Allah. Grieve not for them, and be not in distress because of that which they devise.",
+  "theme": "sabar"
+ },
+ {
+  "id": 94005,
+  "surah": 94,
+  "surahName": "Ash-Sharh",
+  "ayah": 5,
+  "arabic": "فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+  "translationId": "Karena sesungguhnya sesudah kesulitan itu ada kemudahan,",
+  "translationEn": "But lo! with hardship goeth ease,",
+  "theme": "sabar"
+ },
+ {
+  "id": 12087,
+  "surah": 12,
+  "surahName": "Yusuf",
+  "ayah": 87,
+  "arabic": "يَـٰبَنِىَّ ٱذْهَبُوا۟ فَتَحَسَّسُوا۟ مِن يُوسُفَ وَأَخِيهِ وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ ۖ إِنَّهُۥ لَا يَا۟يْـَٔسُ مِن رَّوْحِ ٱللَّهِ إِلَّا ٱلْقَوْمُ ٱلْكَـٰفِرُونَ",
+  "translationId": "Hai anak-anakku, pergilah kamu, maka carilah berita tentang Yusuf dan saudaranya dan jangan kamu berputus asa dari rahmat Allah. Sesungguhnya tiada berputus asa dari rahmat Allah, melainkan kaum yang kafir\".",
+  "translationEn": "Go, O my sons, and ascertain concerning Joseph and his brother, and despair not of the Spirit of Allah. Lo! none despaireth of the Spirit of Allah save disbelieving folk.",
+  "theme": "sabar"
+ },
+ {
+  "id": 11115,
+  "surah": 11,
+  "surahName": "Hud",
+  "ayah": 115,
+  "arabic": "وَٱصْبِرْ فَإِنَّ ٱللَّهَ لَا يُضِيعُ أَجْرَ ٱلْمُحْسِنِينَ",
+  "translationId": "Dan bersabarlah, karena sesungguhnya Allah tiada menyia-nyiakan pahala orang-orang yang berbuat kebaikan.",
+  "translationEn": "And have patience, (O Muhammad), for lo! Allah loseth not the wages of the good.",
+  "theme": "sabar"
+ },
+ {
+  "id": 70005,
+  "surah": 70,
+  "surahName": "Al-Ma'aarij",
+  "ayah": 5,
+  "arabic": "فَٱصْبِرْ صَبْرًا جَمِيلًا",
+  "translationId": "Maka bersabarlah kamu dengan sabar yang baik.",
+  "translationEn": "But be patient (O Muhammad) with a patience fair to see.",
+  "theme": "sabar"
+ },
+ {
+  "id": 52048,
+  "surah": 52,
+  "surahName": "At-Tur",
+  "ayah": 48,
+  "arabic": "وَٱصْبِرْ لِحُكْمِ رَبِّكَ فَإِنَّكَ بِأَعْيُنِنَا ۖ وَسَبِّحْ بِحَمْدِ رَبِّكَ حِينَ تَقُومُ",
+  "translationId": "Dan bersabarlah dalam menunggu ketetapan Tuhanmu, maka sesungguhnya kamu berada dalam penglihatan Kami, dan bertasbihlah dengan memuji Tuhanmu ketika kamu bangun berdiri,",
+  "translationEn": "So wait patiently (O Muhammad) for thy Lord's decree, for surely thou art in Our sight; and hymn the praise of thy Lord when thou uprisest,",
+  "theme": "sabar"
+ },
+ {
+  "id": 40055,
+  "surah": 40,
+  "surahName": "Al-Ghaafir",
+  "ayah": 55,
+  "arabic": "فَٱصْبِرْ إِنَّ وَعْدَ ٱللَّهِ حَقٌّ وَٱسْتَغْفِرْ لِذَنۢبِكَ وَسَبِّحْ بِحَمْدِ رَبِّكَ بِٱلْعَشِىِّ وَٱلْإِبْكَـٰرِ",
+  "translationId": "Maka bersabarlah kamu, karena sesungguhnya janji Allah itu benar, dan mohonlah ampunan untuk dosamu dan bertasbihlah seraya memuji Tuhanmu pada waktu petang dan pagi.",
+  "translationEn": "Then have patience (O Muhammad). Lo! the promise of Allah is true. And ask forgiveness of thy sin, and hymn the praise of thy Lord at fall of night and in the early hours.",
+  "theme": "sabar"
+ },
+ {
+  "id": 8046,
+  "surah": 8,
+  "surahName": "Al-Anfaal",
+  "ayah": 46,
+  "arabic": "وَأَطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ وَلَا تَنَـٰزَعُوا۟ فَتَفْشَلُوا۟ وَتَذْهَبَ رِيحُكُمْ ۖ وَٱصْبِرُوٓا۟ ۚ إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+  "translationId": "Dan taatlah kepada Allah dan Rasul-Nya dan janganlah kamu berbantah-bantahan, yang menyebabkan kamu menjadi gentar dan hilang kekuatanmu dan bersabarlah. Sesungguhnya Allah beserta orang-orang yang sabar.",
+  "translationEn": "And obey Allah and His messenger, and dispute not one with another lest ye falter and your strength depart from you; but be steadfast! Lo! Allah is with the steadfast.",
+  "theme": "sabar"
+ },
+ {
+  "id": 14007,
+  "surah": 14,
+  "surahName": "Ibrahim",
+  "ayah": 7,
+  "arabic": "وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِى لَشَدِيدٌ",
+  "translationId": "Dan (ingatlah juga), tatkala Tuhanmu memaklumkan; \"Sesungguhnya jika kamu bersyukur, pasti Kami akan menambah (nikmat) kepadamu, dan jika kamu mengingkari (nikmat-Ku), maka sesungguhnya azab-Ku sangat pedih\".",
+  "translationEn": "And when your Lord proclaimed: If ye give thanks, I will give you more; but if ye are thankless, lo! My punishment is dire.",
+  "theme": "syukur"
+ },
+ {
+  "id": 2152,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 152,
+  "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+  "translationId": "Karena itu, ingatlah kamu kepada-Ku niscaya Aku ingat (pula) kepadamu, dan bersyukurlah kepada-Ku, dan janganlah kamu mengingkari (nikmat)-Ku.",
+  "translationEn": "Therefore remember Me, I will remember you. Give thanks to Me, and reject not Me.",
+  "theme": "syukur"
+ },
+ {
+  "id": 16018,
+  "surah": 16,
+  "surahName": "An-Nahl",
+  "ayah": 18,
+  "arabic": "وَإِن تَعُدُّوا۟ نِعْمَةَ ٱللَّهِ لَا تُحْصُوهَآ ۗ إِنَّ ٱللَّهَ لَغَفُورٌ رَّحِيمٌ",
+  "translationId": "Dan jika kamu menghitung-hitung nikmat Allah, niscaya kamu tak dapat menentukan jumlahnya. Sesungguhnya Allah benar-benar Maha Pengampun lagi Maha Penyayang.",
+  "translationEn": "And if ye would count the favour of Allah ye cannot reckon it. Lo! Allah is indeed Forgiving, Merciful.",
+  "theme": "syukur"
+ },
+ {
+  "id": 55013,
+  "surah": 55,
+  "surahName": "Ar-Rahmaan",
+  "ayah": 13,
+  "arabic": "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ",
+  "translationId": "Maka nikmat Tuhan kamu yang manakah yang kamu dustakan?",
+  "translationEn": "Which is it, of the favours of your Lord, that ye deny?",
+  "theme": "syukur"
+ },
+ {
+  "id": 2172,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 172,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُلُوا۟ مِن طَيِّبَـٰتِ مَا رَزَقْنَـٰكُمْ وَٱشْكُرُوا۟ لِلَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+  "translationId": "Hai orang-orang yang beriman, makanlah di antara rezeki yang baik-baik yang Kami berikan kepadamu dan bersyukurlah kepada Allah, jika benar-benar kepada-Nya kamu menyembah.",
+  "translationEn": "O ye who believe! Eat of the good things wherewith We have provided you, and render thanks to Allah if it is (indeed) He Whom ye worship.",
+  "theme": "syukur"
+ },
+ {
+  "id": 16114,
+  "surah": 16,
+  "surahName": "An-Nahl",
+  "ayah": 114,
+  "arabic": "فَكُلُوا۟ مِمَّا رَزَقَكُمُ ٱللَّهُ حَلَـٰلًا طَيِّبًا وَٱشْكُرُوا۟ نِعْمَتَ ٱللَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ",
+  "translationId": "Maka makanlah yang halal lagi baik dari rezeki yang telah diberikan Allah kepadamu; dan syukurilah nikmat Allah, jika kamu hanya kepada-Nya saja menyembah.",
+  "translationEn": "So eat of the lawful and good food which Allah hath provided for you, and thank the bounty of your Lord if it is Him ye serve.",
+  "theme": "syukur"
+ },
+ {
+  "id": 39066,
+  "surah": 39,
+  "surahName": "Az-Zumar",
+  "ayah": 66,
+  "arabic": "بَلِ ٱللَّهَ فَٱعْبُدْ وَكُن مِّنَ ٱلشَّـٰكِرِينَ",
+  "translationId": "Karena itu, maka hendaklah Allah saja kamu sembah dan hendaklah kamu termasuk orang-orang yang bersyukur\".",
+  "translationEn": "Nay, but Allah must thou serve, and be among the thankful!",
+  "theme": "syukur"
+ },
+ {
+  "id": 16078,
+  "surah": 16,
+  "surahName": "An-Nahl",
+  "ayah": 78,
+  "arabic": "وَٱللَّهُ أَخْرَجَكُم مِّنۢ بُطُونِ أُمَّهَـٰتِكُمْ لَا تَعْلَمُونَ شَيْـًٔا وَجَعَلَ لَكُمُ ٱلسَّمْعَ وَٱلْأَبْصَـٰرَ وَٱلْأَفْـِٔدَةَ ۙ لَعَلَّكُمْ تَشْكُرُونَ",
+  "translationId": "Dan Allah mengeluarkan kamu dari perut ibumu dalam keadaan tidak mengetahui sesuatupun, dan Dia memberi kamu pendengaran, penglihatan dan hati, agar kamu bersyukur.",
+  "translationEn": "And Allah brought you forth from the wombs of your mothers knowing nothing, and gave you hearing and sight and hearts that haply ye might give thanks.",
+  "theme": "syukur"
+ },
+ {
+  "id": 76003,
+  "surah": 76,
+  "surahName": "Al-Insaan",
+  "ayah": 3,
+  "arabic": "إِنَّا هَدَيْنَـٰهُ ٱلسَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا",
+  "translationId": "Sesungguhnya Kami telah menunjukinya jalan yang lurus; ada yang bersyukur dan ada pula yang kafir.",
+  "translationEn": "Lo! We have shown him the way, whether he be grateful or disbelieving.",
+  "theme": "syukur"
+ },
+ {
+  "id": 4110,
+  "surah": 4,
+  "surahName": "An-Nisaa",
+  "ayah": 110,
+  "arabic": "وَمَن يَعْمَلْ سُوٓءًا أَوْ يَظْلِمْ نَفْسَهُۥ ثُمَّ يَسْتَغْفِرِ ٱللَّهَ يَجِدِ ٱللَّهَ غَفُورًا رَّحِيمًا",
+  "translationId": "Dan barangsiapa yang mengerjakan kejahatan dan menganiaya dirinya, kemudian ia mohon ampun kepada Allah, niscaya ia mendapati Allah Maha Pengampun lagi Maha Penyayang.",
+  "translationEn": "Yet whoso doeth evil or wrongeth his own soul, then seeketh pardon of Allah, will find Allah Forgiving, Merciful.",
+  "theme": "taubat"
+ },
+ {
+  "id": 7023,
+  "surah": 7,
+  "surahName": "Al-A'raaf",
+  "ayah": 23,
+  "arabic": "قَالَا رَبَّنَا ظَلَمْنَآ أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ٱلْخَـٰسِرِينَ",
+  "translationId": "Keduanya berkata: \"Ya Tuhan kami, kami telah menganiaya diri kami sendiri, dan jika Engkau tidak mengampuni kami dan memberi rahmat kepada kami, niscaya pastilah kami termasuk orang-orang yang merugi.",
+  "translationEn": "They said: Our Lord! We have wronged ourselves. If thou forgive us not and have not mercy on us, surely we are of the lost!",
+  "theme": "taubat"
+ },
+ {
+  "id": 11090,
+  "surah": 11,
+  "surahName": "Hud",
+  "ayah": 90,
+  "arabic": "وَٱسْتَغْفِرُوا۟ رَبَّكُمْ ثُمَّ تُوبُوٓا۟ إِلَيْهِ ۚ إِنَّ رَبِّى رَحِيمٌ وَدُودٌ",
+  "translationId": "Dan mohonlah ampun kepada Tuhanmu kemudian bertaubatlah kepada-Nya. Sesungguhnya Tuhanku Maha Penyayang lagi Maha Pengasih.",
+  "translationEn": "Ask pardon of your Lord and then turn unto Him (repentant). Lo! my Lord is Merciful, Loving.",
+  "theme": "taubat"
+ },
+ {
+  "id": 40003,
+  "surah": 40,
+  "surahName": "Al-Ghaafir",
+  "ayah": 3,
+  "arabic": "غَافِرِ ٱلذَّنۢبِ وَقَابِلِ ٱلتَّوْبِ شَدِيدِ ٱلْعِقَابِ ذِى ٱلطَّوْلِ ۖ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ إِلَيْهِ ٱلْمَصِيرُ",
+  "translationId": "Yang Mengampuni dosa dan Menerima taubat lagi keras hukuman-Nya. Yang mempunyai karunia. Tiada Tuhan (yang berhak disembah) selain Dia. Hanya kepada-Nya-lah kembali (semua makhluk).",
+  "translationEn": "The Forgiver of sin, the Accepter of repentance, the Stern in punishment, the Bountiful. There is no Allah save Him. Unto Him is the journeying.",
+  "theme": "taubat"
+ },
+ {
+  "id": 20082,
+  "surah": 20,
+  "surahName": "Taa-Haa",
+  "ayah": 82,
+  "arabic": "وَإِنِّى لَغَفَّارٌ لِّمَن تَابَ وَءَامَنَ وَعَمِلَ صَـٰلِحًا ثُمَّ ٱهْتَدَىٰ",
+  "translationId": "Dan sesungguhnya Aku Maha Pengampun bagi orang yang bertaubat, beriman, beramal saleh, kemudian tetap di jalan yang benar.",
+  "translationEn": "And lo! verily I am Forgiving toward him who repenteth and believeth and doeth good, and afterward walketh aright.",
+  "theme": "taubat"
+ },
+ {
+  "id": 5039,
+  "surah": 5,
+  "surahName": "Al-Maaida",
+  "ayah": 39,
+  "arabic": "فَمَن تَابَ مِنۢ بَعْدِ ظُلْمِهِۦ وَأَصْلَحَ فَإِنَّ ٱللَّهَ يَتُوبُ عَلَيْهِ ۗ إِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+  "translationId": "Maka barangsiapa bertaubat (di antara pencuri-pencuri itu) sesudah melakukan kejahatan itu dan memperbaiki diri, maka sesungguhnya Allah menerima taubatnya. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+  "translationEn": "But whoso repenteth after his wrongdoing and amendeth, lo! Allah will relent toward him. Lo! Allah is Forgiving, Merciful.",
+  "theme": "taubat"
+ },
+ {
+  "id": 9104,
+  "surah": 9,
+  "surahName": "At-Tawba",
+  "ayah": 104,
+  "arabic": "أَلَمْ يَعْلَمُوٓا۟ أَنَّ ٱللَّهَ هُوَ يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَأْخُذُ ٱلصَّدَقَـٰتِ وَأَنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+  "translationId": "Tidaklah mereka mengetahui, bahwasanya Allah menerima taubat dari hamba-hamba-Nya dan menerima zakat dan bahwasanya Allah Maha Penerima taubat lagi Maha Penyayang?",
+  "translationEn": "Know they not that Allah is He Who accepteth repentance from His bondmen and taketh the alms, and that Allah is He Who is the Relenting, the Merciful.",
+  "theme": "taubat"
+ },
+ {
+  "id": 42025,
+  "surah": 42,
+  "surahName": "Ash-Shura",
+  "ayah": 25,
+  "arabic": "وَهُوَ ٱلَّذِى يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَعْفُوا۟ عَنِ ٱلسَّيِّـَٔاتِ وَيَعْلَمُ مَا تَفْعَلُونَ",
+  "translationId": "Dan Dialah yang menerima taubat dari hamba-hamba-Nya dan memaafkan kesalahan-kesalahan dan mengetahui apa yang kamu kerjakan,",
+  "translationEn": "And He it is Who accepteth repentance from His bondmen, and pardoneth the evil deeds, and knoweth what ye do,",
+  "theme": "taubat"
+ },
+ {
+  "id": 5074,
+  "surah": 5,
+  "surahName": "Al-Maaida",
+  "ayah": 74,
+  "arabic": "أَفَلَا يَتُوبُونَ إِلَى ٱللَّهِ وَيَسْتَغْفِرُونَهُۥ ۚ وَٱللَّهُ غَفُورٌ رَّحِيمٌ",
+  "translationId": "Maka mengapa mereka tidak bertaubat kepada Allah dan memohon ampun kepada-Nya?. Dan Allah Maha Pengampun lagi Maha Penyayang.",
+  "translationEn": "Will they not rather turn unto Allah and seek forgiveness of Him? For Allah is Forgiving, Merciful.",
+  "theme": "taubat"
+ },
+ {
+  "id": 39054,
+  "surah": 39,
+  "surahName": "Az-Zumar",
+  "ayah": 54,
+  "arabic": "وَأَنِيبُوٓا۟ إِلَىٰ رَبِّكُمْ وَأَسْلِمُوا۟ لَهُۥ مِن قَبْلِ أَن يَأْتِيَكُمُ ٱلْعَذَابُ ثُمَّ لَا تُنصَرُونَ",
+  "translationId": "Dan kembalilah kamu kepada Tuhanmu, dan berserah dirilah kepada-Nya sebelum datang azab kepadamu kemudian kamu tidak dapat ditolong (lagi).",
+  "translationEn": "Turn unto your Lord repentant, and surrender unto Him, before there come unto you the doom, when ye cannot be helped.",
+  "theme": "taubat"
+ },
+ {
+  "id": 7153,
+  "surah": 7,
+  "surahName": "Al-A'raaf",
+  "ayah": 153,
+  "arabic": "وَٱلَّذِينَ عَمِلُوا۟ ٱلسَّيِّـَٔاتِ ثُمَّ تَابُوا۟ مِنۢ بَعْدِهَا وَءَامَنُوٓا۟ إِنَّ رَبَّكَ مِنۢ بَعْدِهَا لَغَفُورٌ رَّحِيمٌ",
+  "translationId": "Orang-orang yang mengerjakan kejahatan, kemudian bertaubat sesudah itu dan beriman; sesungguhnya Tuhan kamu sesudah taubat yang disertai dengan iman itu adalah Maha Pengampun lagi Maha Penyayang.",
+  "translationEn": "But those who do ill-deeds and afterward repent and believe - lo! for them, afterward, Allah is Forgiving, Merciful.",
+  "theme": "taubat"
+ },
+ {
+  "id": 25071,
+  "surah": 25,
+  "surahName": "Al-Furqaan",
+  "ayah": 71,
+  "arabic": "وَمَن تَابَ وَعَمِلَ صَـٰلِحًا فَإِنَّهُۥ يَتُوبُ إِلَى ٱللَّهِ مَتَابًا",
+  "translationId": "Dan orang-orang yang bertaubat dan mengerjakan amal saleh, maka sesungguhnya dia bertaubat kepada Allah dengan taubat yang sebenar-benarnya.",
+  "translationEn": "And whosoever repenteth and doeth good, he verily repenteth toward Allah with true repentance -",
+  "theme": "taubat"
+ },
+ {
+  "id": 11006,
+  "surah": 11,
+  "surahName": "Hud",
+  "ayah": 6,
+  "arabic": "۞ وَمَا مِن دَآبَّةٍ فِى ٱلْأَرْضِ إِلَّا عَلَى ٱللَّهِ رِزْقُهَا وَيَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَا ۚ كُلٌّ فِى كِتَـٰبٍ مُّبِينٍ",
+  "translationId": "Dan tidak ada suatu binatang melata pun di bumi melainkan Allah-lah yang memberi rezekinya, dan Dia mengetahui tempat berdiam binatang itu dan tempat penyimpanannya. Semuanya tertulis dalam Kitab yang nyata (Lauh mahfuzh).",
+  "translationEn": "And there is not a beast in the earth but the sustenance thereof dependeth on Allah. He knoweth its habitation and its repository. All is in a clear Record.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 51022,
+  "surah": 51,
+  "surahName": "Adh-Dhaariyat",
+  "ayah": 22,
+  "arabic": "وَفِى ٱلسَّمَآءِ رِزْقُكُمْ وَمَا تُوعَدُونَ",
+  "translationId": "Dan di langit terdapat (sebab-sebab) rezekimu dan terdapat (pula) apa yang dijanjikan kepadamu.",
+  "translationEn": "And in the heaven is your providence and that which ye are promised;",
+  "theme": "rezeki"
+ },
+ {
+  "id": 29060,
+  "surah": 29,
+  "surahName": "Al-Ankaboot",
+  "ayah": 60,
+  "arabic": "وَكَأَيِّن مِّن دَآبَّةٍ لَّا تَحْمِلُ رِزْقَهَا ٱللَّهُ يَرْزُقُهَا وَإِيَّاكُمْ ۚ وَهُوَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+  "translationId": "Dan berapa banyak binatang yang tidak (dapat) membawa (mengurus) rezekinya sendiri. Allah-lah yang memberi rezeki kepadanya dan kepadamu dan Dia Maha Mendengar lagi Maha Mengetahui.",
+  "translationEn": "And how many an animal there is that beareth not its own provision! Allah provideth for it and for you. He is the Hearer, the Knower.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 62010,
+  "surah": 62,
+  "surahName": "Al-Jumu'a",
+  "ayah": 10,
+  "arabic": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ",
+  "translationId": "Apabila telah ditunaikan shalat, maka bertebaranlah kamu di muka bumi; dan carilah karunia Allah dan ingatlah Allah banyak-banyak supaya kamu beruntung.",
+  "translationEn": "And when the prayer is ended, then disperse in the land and seek of Allah's bounty, and remember Allah much, that ye may be successful.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 67015,
+  "surah": 67,
+  "surahName": "Al-Mulk",
+  "ayah": 15,
+  "arabic": "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًا فَٱمْشُوا۟ فِى مَنَاكِبِهَا وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ",
+  "translationId": "Dialah Yang menjadikan bumi itu mudah bagi kamu, maka berjalanlah di segala penjurunya dan makanlah sebahagian dari rezeki-Nya. Dan hanya kepada-Nya-lah kamu (kembali setelah) dibangkitkan.",
+  "translationEn": "He it is Who hath made the earth subservient unto you, so Walk in the paths thereof and eat of His providence. And unto Him will be the resurrection (of the dead).",
+  "theme": "rezeki"
+ },
+ {
+  "id": 17030,
+  "surah": 17,
+  "surahName": "Al-Israa",
+  "ayah": 30,
+  "arabic": "إِنَّ رَبَّكَ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ ۚ إِنَّهُۥ كَانَ بِعِبَادِهِۦ خَبِيرًۢا بَصِيرًا",
+  "translationId": "Sesungguhnya Tuhanmu melapangkan rezeki kepada siapa yang Dia kehendaki dan menyempitkannya; sesungguhnya Dia Maha Mengetahui lagi Maha Melihat akan hamba-hamba-Nya.",
+  "translationEn": "Lo! thy Lord enlargeth the provision for whom He will, and straiteneth (it for whom He will). Lo, He was ever Knower, Seer of His slaves.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 29062,
+  "surah": 29,
+  "surahName": "Al-Ankaboot",
+  "ayah": 62,
+  "arabic": "ٱللَّهُ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ مِنْ عِبَادِهِۦ وَيَقْدِرُ لَهُۥٓ ۚ إِنَّ ٱللَّهَ بِكُلِّ شَىْءٍ عَلِيمٌ",
+  "translationId": "Allah melapangkan rezeki bagi siapa yang dikehendaki-Nya di antara hamba-hamba-Nya dan Dia (pula) yang menyempitkan baginya. Sesungguhnya Allah Maha Mengetahui segala sesuatu.",
+  "translationEn": "Allah maketh the provision wide for whom He will of His bondmen, and straiteneth it for whom (He will). Lo! Allah is Aware of all things.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 42012,
+  "surah": 42,
+  "surahName": "Ash-Shura",
+  "ayah": 12,
+  "arabic": "لَهُۥ مَقَالِيدُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۖ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ ۚ إِنَّهُۥ بِكُلِّ شَىْءٍ عَلِيمٌ",
+  "translationId": "Kepunyaan-Nya-lah perbendaharaan langit dan bumi; Dia melapangkan rezeki bagi siapa yang dikehendaki-Nya dan menyempitkan(nya). Sesungguhnya Dia Maha Mengetahui segala sesuatu.",
+  "translationEn": "His are the keys of the heavens and the earth. He enlargeth providence for whom He will and straiteneth (it for whom He will). Lo! He is Knower of all things.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 34036,
+  "surah": 34,
+  "surahName": "Saba",
+  "ayah": 36,
+  "arabic": "قُلْ إِنَّ رَبِّى يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ وَلَـٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ",
+  "translationId": "Katakanlah: \"Sesungguhnya Tuhanku melapangkan rezeki bagi siapa yang dikehendaki-Nya dan menyempitkan (bagi siapa yang dikehendaki-Nya). akan tetapi kebanyakan manusia tidak mengetahui\".",
+  "translationEn": "Say (O Muhammad): Lo! my Lord enlargeth the provision for whom He will and narroweth it (for whom He will). But most of mankind know not.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 42019,
+  "surah": 42,
+  "surahName": "Ash-Shura",
+  "ayah": 19,
+  "arabic": "ٱللَّهُ لَطِيفٌۢ بِعِبَادِهِۦ يَرْزُقُ مَن يَشَآءُ ۖ وَهُوَ ٱلْقَوِىُّ ٱلْعَزِيزُ",
+  "translationId": "Allah Maha lembut terhadap hamba-hamba-Nya; Dia memberi rezeki kepada yang di kehendaki-Nya dan Dialah Yang Maha Kuat lagi Maha Perkasa.",
+  "translationEn": "Allah is gracious unto His slaves. He provideth for whom He will. And He is the Strong, the Mighty.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 13026,
+  "surah": 13,
+  "surahName": "Ar-Ra'd",
+  "ayah": 26,
+  "arabic": "ٱللَّهُ يَبْسُطُ ٱلرِّزْقَ لِمَن يَشَآءُ وَيَقْدِرُ ۚ وَفَرِحُوا۟ بِٱلْحَيَوٰةِ ٱلدُّنْيَا وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا فِى ٱلْـَٔاخِرَةِ إِلَّا مَتَـٰعٌ",
+  "translationId": "Allah meluaskan rezeki dan menyempitkannya bagi siapa yang Dia kehendaki. Mereka bergembira dengan kehidupan di dunia, padahal kehidupan dunia itu (dibanding dengan) kehidupan akhirat, hanyalah kesenangan (yang sedikit).",
+  "translationEn": "Allah enlargeth livelihood for whom He will, and straiteneth (it for whom He will); and they rejoice in the life of the world, whereas the life of the world is but brief comfort as compared with the Hereafter.",
+  "theme": "rezeki"
+ },
+ {
+  "id": 17024,
+  "surah": 17,
+  "surahName": "Al-Israa",
+  "ayah": 24,
+  "arabic": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًا",
+  "translationId": "Dan rendahkanlah dirimu terhadap mereka berdua dengan penuh kesayangan dan ucapkanlah: \"Wahai Tuhanku, kasihilah mereka keduanya, sebagaimana mereka berdua telah mendidik aku waktu kecil\".",
+  "translationEn": "And lower unto them the wing of submission through mercy, and say: My Lord! Have mercy on them both as they did care for me when I was little.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 25074,
+  "surah": 25,
+  "surahName": "Al-Furqaan",
+  "ayah": 74,
+  "arabic": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّـٰتِنَا قُرَّةَ أَعْيُنٍ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+  "translationId": "Dan orang orang yang berkata: \"Ya Tuhan kami, anugrahkanlah kepada kami isteri-isteri kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami imam bagi orang-orang yang bertakwa.",
+  "translationEn": "And who say: Our Lord! Vouchsafe us comfort of our wives and of our offspring, and make us patterns for (all) those who ward off (evil).",
+  "theme": "keluarga"
+ },
+ {
+  "id": 14041,
+  "surah": 14,
+  "surahName": "Ibrahim",
+  "ayah": 41,
+  "arabic": "رَبَّنَا ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ ٱلْحِسَابُ",
+  "translationId": "Ya Tuhan kami, beri ampunlah aku dan kedua ibu bapaku dan sekalian orang-orang mukmin pada hari terjadinya hisab (hari kiamat)\".",
+  "translationEn": "Our Lord! Forgive me and my parents and believers on the day when the account is cast.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 71028,
+  "surah": 71,
+  "surahName": "Nooh",
+  "ayah": 28,
+  "arabic": "رَّبِّ ٱغْفِرْ لِى وَلِوَٰلِدَىَّ وَلِمَن دَخَلَ بَيْتِىَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ وَلَا تَزِدِ ٱلظَّـٰلِمِينَ إِلَّا تَبَارًۢا",
+  "translationId": "Ya Tuhanku! Ampunilah aku, ibu bapakku, orang yang masuk ke rumahku dengan beriman dan semua orang yang beriman laki-laki dan perempuan. Dan janganlah Engkau tambahkan bagi orang-orang yang zalim itu selain kebinasaan\".",
+  "translationEn": "My Lord! Forgive me and my parents and him who entereth my house believing, and believing men and believing women, and increase not the wrong-doers in aught save ruin.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 14039,
+  "surah": 14,
+  "surahName": "Ibrahim",
+  "ayah": 39,
+  "arabic": "ٱلْحَمْدُ لِلَّهِ ٱلَّذِى وَهَبَ لِى عَلَى ٱلْكِبَرِ إِسْمَـٰعِيلَ وَإِسْحَـٰقَ ۚ إِنَّ رَبِّى لَسَمِيعُ ٱلدُّعَآءِ",
+  "translationId": "Segala puji bagi Allah yang telah menganugerahkan kepadaku di hari tua(ku) Ismail dan Ishaq. Sesungguhnya Tuhanku, benar-benar Maha Mendengar (memperkenankan) doa.",
+  "translationEn": "Praise be to Allah Who hath given me, in my old age, Ishmael and Isaac! Lo! my Lord is indeed the Hearer of Prayer.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 3038,
+  "surah": 3,
+  "surahName": "Aal-i-Imraan",
+  "ayah": 38,
+  "arabic": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ ۖ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+  "translationId": "Di sanalah Zakariya mendoa kepada Tuhannya seraya berkata: \"Ya Tuhanku, berilah aku dari sisi Engkau seorang anak yang baik. Sesungguhnya Engkau Maha Pendengar doa\".",
+  "translationEn": "Then Zachariah prayed unto his Lord and said: My Lord! Bestow upon me of Thy bounty goodly offspring. Lo! Thou art the Hearer of Prayer.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 21089,
+  "surah": 21,
+  "surahName": "Al-Anbiyaa",
+  "ayah": 89,
+  "arabic": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+  "translationId": "Dan (ingatlah kisah) Zakaria, tatkala ia menyeru Tuhannya: \"Ya Tuhanku janganlah Engkau membiarkan aku hidup seorang diri dan Engkaulah Waris Yang Paling Baik.",
+  "translationEn": "And Zachariah, when he cried unto his Lord: My Lord! Leave me not childless, though Thou art the Best of inheritors.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 19047,
+  "surah": 19,
+  "surahName": "Maryam",
+  "ayah": 47,
+  "arabic": "قَالَ سَلَـٰمٌ عَلَيْكَ ۖ سَأَسْتَغْفِرُ لَكَ رَبِّىٓ ۖ إِنَّهُۥ كَانَ بِى حَفِيًّا",
+  "translationId": "Berkata Ibrahim: \"Semoga keselamatan dilimpahkan kepadamu, aku akan memintakan ampun bagimu kepada Tuhanku. Sesungguhnya Dia sangat baik kepadaku.",
+  "translationEn": "He said: Peace be unto thee! I shall ask forgiveness of my Lord for thee. Lo! He was ever gracious unto me.",
+  "theme": "keluarga"
+ },
+ {
+  "id": 96001,
+  "surah": 96,
+  "surahName": "Al-Alaq",
+  "ayah": 1,
+  "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+  "translationId": "Bacalah dengan (menyebut) nama Tuhanmu Yang menciptakan,",
+  "translationEn": "Read: In the name of thy Lord Who createth,",
+  "theme": "ilmu"
+ },
+ {
+  "id": 96005,
+  "surah": 96,
+  "surahName": "Al-Alaq",
+  "ayah": 5,
+  "arabic": "عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ",
+  "translationId": "Dia mengajar kepada manusia apa yang tidak diketahuinya.",
+  "translationEn": "Teacheth man that which he knew not.",
+  "theme": "ilmu"
+ },
+ {
+  "id": 3190,
+  "surah": 3,
+  "surahName": "Aal-i-Imraan",
+  "ayah": 190,
+  "arabic": "إِنَّ فِى خَلْقِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَـَٔايَـٰتٍ لِّأُو۟لِى ٱلْأَلْبَـٰبِ",
+  "translationId": "Sesungguhnya dalam penciptaan langit dan bumi, dan silih bergantinya malam dan siang terdapat tanda-tanda bagi orang-orang yang berakal,",
+  "translationEn": "Lo! In the creation of the heavens and the earth and (in) the difference of night and day are tokens (of His Sovereignty) for men of understanding,",
+  "theme": "ilmu"
+ },
+ {
+  "id": 17036,
+  "surah": 17,
+  "surahName": "Al-Israa",
+  "ayah": 36,
+  "arabic": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ ۚ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَـٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًا",
+  "translationId": "Dan janganlah kamu mengikuti apa yang kamu tidak mempunyai pengetahuan tentangnya. Sesungguhnya pendengaran, penglihatan dan hati, semuanya itu akan diminta pertanggungan jawabnya.",
+  "translationEn": "(O man), follow not that whereof thou hast no knowledge. Lo! the hearing and the sight and the heart - of each of these it will be asked.",
+  "theme": "ilmu"
+ },
+ {
+  "id": 16043,
+  "surah": 16,
+  "surahName": "An-Nahl",
+  "ayah": 43,
+  "arabic": "وَمَآ أَرْسَلْنَا مِن قَبْلِكَ إِلَّا رِجَالًا نُّوحِىٓ إِلَيْهِمْ ۚ فَسْـَٔلُوٓا۟ أَهْلَ ٱلذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ",
+  "translationId": "Dan Kami tidak mengutus sebelum kamu, kecuali orang-orang lelaki yang Kami beri wahyu kepada mereka; maka bertanyalah kepada orang yang mempunyai pengetahuan jika kamu tidak mengetahui,",
+  "translationEn": "And We sent not (as Our messengers) before thee other than men whom We inspired - Ask the followers of the Remembrance if ye know not! -",
+  "theme": "ilmu"
+ },
+ {
+  "id": 55002,
+  "surah": 55,
+  "surahName": "Ar-Rahmaan",
+  "ayah": 2,
+  "arabic": "عَلَّمَ ٱلْقُرْءَانَ",
+  "translationId": "Yang telah mengajarkan al Quran.",
+  "translationEn": "Hath made known the Qur'an.",
+  "theme": "ilmu"
+ },
+ {
+  "id": 20114,
+  "surah": 20,
+  "surahName": "Taa-Haa",
+  "ayah": 114,
+  "arabic": "فَتَعَـٰلَى ٱللَّهُ ٱلْمَلِكُ ٱلْحَقُّ ۗ وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ ۖ وَقُل رَّبِّ زِدْنِى عِلْمًا",
+  "translationId": "Maka Maha Tinggi Allah Raja Yang sebenar-benarnya, dan janganlah kamu tergesa-gesa membaca Al qur'an sebelum disempurnakan mewahyukannya kepadamu, dan katakanlah: \"Ya Tuhanku, tambahkanlah kepadaku ilmu pengetahuan\".",
+  "translationEn": "Then exalted be Allah, the True King! And hasten not (O Muhammad) with the Qur'an ere its revelation hath been perfected unto thee, and say: My Lord! Increase me in knowledge.",
+  "theme": "ilmu"
+ },
+ {
+  "id": 33041,
+  "surah": 33,
+  "surahName": "Al-Ahzaab",
+  "ayah": 41,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ ٱللَّهَ ذِكْرًا كَثِيرًا",
+  "translationId": "Hai orang-orang yang beriman, berzdikirlah (dengan menyebut nama) Allah, zikir yang sebanyak-banyaknya.",
+  "translationEn": "O ye who believe! Remember Allah with much remembrance.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 33042,
+  "surah": 33,
+  "surahName": "Al-Ahzaab",
+  "ayah": 42,
+  "arabic": "وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا",
+  "translationId": "Dan bertasbihlah kepada-Nya diwaktu pagi dan petang.",
+  "translationEn": "And glorify Him early and late.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 62010,
+  "surah": 62,
+  "surahName": "Al-Jumu'a",
+  "ayah": 10,
+  "arabic": "فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ",
+  "translationId": "Apabila telah ditunaikan shalat, maka bertebaranlah kamu di muka bumi; dan carilah karunia Allah dan ingatlah Allah banyak-banyak supaya kamu beruntung.",
+  "translationEn": "And when the prayer is ended, then disperse in the land and seek of Allah's bounty, and remember Allah much, that ye may be successful.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 20014,
+  "surah": 20,
+  "surahName": "Taa-Haa",
+  "ayah": 14,
+  "arabic": "إِنَّنِىٓ أَنَا ٱللَّهُ لَآ إِلَـٰهَ إِلَّآ أَنَا۠ فَٱعْبُدْنِى وَأَقِمِ ٱلصَّلَوٰةَ لِذِكْرِىٓ",
+  "translationId": "Sesungguhnya Aku ini adalah Allah, tidak ada Tuhan (yang hak) selain Aku, maka sembahlah Aku dan dirikanlah shalat untuk mengingat Aku.",
+  "translationEn": "Lo! I, even I, am Allah, There is no Allah save Me. So serve Me and establish worship for My remembrance.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 7205,
+  "surah": 7,
+  "surahName": "Al-A'raaf",
+  "ayah": 205,
+  "arabic": "وَٱذْكُر رَّبَّكَ فِى نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ ٱلْجَهْرِ مِنَ ٱلْقَوْلِ بِٱلْغُدُوِّ وَٱلْـَٔاصَالِ وَلَا تَكُن مِّنَ ٱلْغَـٰفِلِينَ",
+  "translationId": "Dan sebutlah (nama) Tuhanmu dalam hatimu dengan merendahkan diri dan rasa takut, dan dengan tidak mengeraskan suara, di waktu pagi dan petang, dan janganlah kamu termasuk orang-orang yang lalai.",
+  "translationEn": "And do thou (O Muhammad) remember thy Lord within thyself humbly and with awe, below thy breath, at morn and evening. And be not thou of the neglectful.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 63009,
+  "surah": 63,
+  "surahName": "Al-Munaafiqoon",
+  "ayah": 9,
+  "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ عَن ذِكْرِ ٱللَّهِ ۚ وَمَن يَفْعَلْ ذَٰلِكَ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ",
+  "translationId": "Hai orang-orang beriman, janganlah hartamu dan anak-anakmu melalaikan kamu dari mengingat Allah. Barangsiapa yang berbuat demikian maka mereka itulah orang-orang yang merugi.",
+  "translationEn": "O ye who believe! Let not your wealth nor your children distract you from remembrance of Allah. Those who do so, they are the losers.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 2152,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 152,
+  "arabic": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+  "translationId": "Karena itu, ingatlah kamu kepada-Ku niscaya Aku ingat (pula) kepadamu, dan bersyukurlah kepada-Ku, dan janganlah kamu mengingkari (nikmat)-Ku.",
+  "translationEn": "Therefore remember Me, I will remember you. Give thanks to Me, and reject not Me.",
+  "theme": "dzikir"
+ },
+ {
+  "id": 73008,
+  "surah": 73,
+  "surahName": "Al-Muzzammil",
+  "ayah": 8,
+  "arabic": "وَٱذْكُرِ ٱسْمَ رَبِّكَ وَتَبَتَّلْ إِلَيْهِ تَبْتِيلًا",
+  "translationId": "Sebutlah nama Tuhanmu, dan beribadatlah kepada-Nya dengan penuh ketekunan.",
+  "translationEn": "So remember the name of thy Lord and devote thyself with a complete devotion -",
+  "theme": "dzikir"
+ },
+ {
+  "id": 17037,
+  "surah": 17,
+  "surahName": "Al-Israa",
+  "ayah": 37,
+  "arabic": "وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّكَ لَن تَخْرِقَ ٱلْأَرْضَ وَلَن تَبْلُغَ ٱلْجِبَالَ طُولًا",
+  "translationId": "Dan janganlah kamu berjalan di muka bumi ini dengan sombong, karena sesungguhnya kamu sekali-kali tidak dapat menembus bumi dan sekali-kali kamu tidak akan sampai setinggi gunung.",
+  "translationEn": "And walk not in the earth exultant. Lo! thou canst not rend the earth, nor canst thou stretch to the height of the hills.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 31018,
+  "surah": 31,
+  "surahName": "Luqman",
+  "ayah": 18,
+  "arabic": "وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا ۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
+  "translationId": "Dan janganlah kamu memalingkan mukamu dari manusia (karena sombong) dan janganlah kamu berjalan di muka bumi dengan angkuh. Sesungguhnya Allah tidak menyukai orang-orang yang sombong lagi membanggakan diri.",
+  "translationEn": "Turn not thy cheek in scorn toward folk, nor walk with pertness in the land. Lo! Allah loveth not each braggart boaster.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 31019,
+  "surah": 31,
+  "surahName": "Luqman",
+  "ayah": 19,
+  "arabic": "وَٱقْصِدْ فِى مَشْيِكَ وَٱغْضُضْ مِن صَوْتِكَ ۚ إِنَّ أَنكَرَ ٱلْأَصْوَٰتِ لَصَوْتُ ٱلْحَمِيرِ",
+  "translationId": "Dan sederhanalah kamu dalam berjalan dan lunakkanlah suaramu. Sesungguhnya seburuk-buruk suara ialah suara keledai.",
+  "translationEn": "Be modest in thy bearing and subdue thy voice. Lo! the harshest of all voices is the voice of the ass.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 2263,
+  "surah": 2,
+  "surahName": "Al-Baqara",
+  "ayah": 263,
+  "arabic": "۞ قَوْلٌ مَّعْرُوفٌ وَمَغْفِرَةٌ خَيْرٌ مِّن صَدَقَةٍ يَتْبَعُهَآ أَذًى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌ",
+  "translationId": "Perkataan yang baik dan pemberian maaf lebih baik dari sedekah yang diiringi dengan sesuatu yang menyakitkan (perasaan si penerima). Allah Maha Kaya lagi Maha Penyantun.",
+  "translationEn": "A kind word with forgiveness is better than almsgiving followed by injury. Allah is Absolute, Clement.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 41034,
+  "surah": 41,
+  "surahName": "Fussilat",
+  "ayah": 34,
+  "arabic": "وَلَا تَسْتَوِى ٱلْحَسَنَةُ وَلَا ٱلسَّيِّئَةُ ۚ ٱدْفَعْ بِٱلَّتِى هِىَ أَحْسَنُ فَإِذَا ٱلَّذِى بَيْنَكَ وَبَيْنَهُۥ عَدَٰوَةٌ كَأَنَّهُۥ وَلِىٌّ حَمِيمٌ",
+  "translationId": "Dan tidaklah sama kebaikan dan kejahatan. Tolaklah (kejahatan itu) dengan cara yang lebih baik, maka tiba-tiba orang yang antaramu dan antara dia ada permusuhan seolah-olah telah menjadi teman yang sangat setia.",
+  "translationEn": "The good deed and the evil deed are not alike. Repel the evil deed with one which is better, then lo! he, between whom and thee there was enmity (will become) as though he was a bosom friend.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 25063,
+  "surah": 25,
+  "surahName": "Al-Furqaan",
+  "ayah": 63,
+  "arabic": "وَعِبَادُ ٱلرَّحْمَـٰنِ ٱلَّذِينَ يَمْشُونَ عَلَى ٱلْأَرْضِ هَوْنًا وَإِذَا خَاطَبَهُمُ ٱلْجَـٰهِلُونَ قَالُوا۟ سَلَـٰمًا",
+  "translationId": "Dan hamba-hamba Tuhan yang Maha Penyayang itu (ialah) orang-orang yang berjalan di atas bumi dengan rendah hati dan apabila orang-orang jahil menyapa mereka, mereka mengucapkan kata-kata (yang mengandung) keselamatan.",
+  "translationEn": "The (faithful) slaves of the Beneficent are they who walk upon the earth modestly, and when the foolish ones address them answer: Peace;",
+  "theme": "akhlak"
+ },
+ {
+  "id": 60008,
+  "surah": 60,
+  "surahName": "Al-Mumtahana",
+  "ayah": 8,
+  "arabic": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَـٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَـٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ ۚ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+  "translationId": "Allah tidak melarang kamu untuk berbuat baik dan berlaku adil terhadap orang-orang yang tiada memerangimu karena agama dan tidak (pula) mengusir kamu dari negerimu. Sesungguhnya Allah menyukai orang-orang yang berlaku adil.",
+  "translationEn": "Allah forbiddeth you not those who warred not against you on account of religion and drove you not out from your homes, that ye should show them kindness and deal justly with them. Lo! Allah loveth the just dealers.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 68004,
+  "surah": 68,
+  "surahName": "Al-Qalam",
+  "ayah": 4,
+  "arabic": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ",
+  "translationId": "Dan sesungguhnya kamu benar-benar berbudi pekerti yang agung.",
+  "translationEn": "And lo! thou art of a tremendous nature.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 7199,
+  "surah": 7,
+  "surahName": "Al-A'raaf",
+  "ayah": 199,
+  "arabic": "خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَـٰهِلِينَ",
+  "translationId": "Jadilah engkau pemaaf dan suruhlah orang mengerjakan yang ma'ruf, serta berpalinglah dari pada orang-orang yang bodoh.",
+  "translationEn": "Keep to forgiveness (O Muhammad), and enjoin kindness, and turn away from the ignorant.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 42043,
+  "surah": 42,
+  "surahName": "Ash-Shura",
+  "ayah": 43,
+  "arabic": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنْ عَزْمِ ٱلْأُمُورِ",
+  "translationId": "Tetapi orang yang bersabar dan memaafkan, sesungguhnya (perbuatan) yang demikian itu termasuk hal-hal yang diutamakan.",
+  "translationEn": "And verily whoso is patient and forgiveth - lo! that, verily, is (of) the steadfast heart of things.",
+  "theme": "akhlak"
+ },
+ {
+  "id": 9051,
+  "surah": 9,
+  "surahName": "At-Tawba",
+  "ayah": 51,
+  "arabic": "قُل لَّن يُصِيبَنَآ إِلَّا مَا كَتَبَ ٱللَّهُ لَنَا هُوَ مَوْلَىٰنَا ۚ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+  "translationId": "Katakanlah: \"Sekali-kali tidak akan menimpa kami melainkan apa yang telah ditetapkan Allah untuk kami. Dialah Pelindung kami, dan hanya kepada Allah orang-orang yang beriman harus bertawakal\".",
+  "translationEn": "Say: Naught befalleth us save that which Allah hath decreed for us. He is our Protecting Friend. In Allah let believers put their trust!",
+  "theme": "tawakal"
+ },
+ {
+  "id": 25058,
+  "surah": 25,
+  "surahName": "Al-Furqaan",
+  "ayah": 58,
+  "arabic": "وَتَوَكَّلْ عَلَى ٱلْحَىِّ ٱلَّذِى لَا يَمُوتُ وَسَبِّحْ بِحَمْدِهِۦ ۚ وَكَفَىٰ بِهِۦ بِذُنُوبِ عِبَادِهِۦ خَبِيرًا",
+  "translationId": "Dan bertawakkallah kepada Allah yang hidup (kekal) Yang tidak mati, dan bertasbihlah dengan memuji-Nya. Dan cukuplah Dia Maha Mengetahui dosa-dosa hamba-hamba-Nya.",
+  "translationEn": "And trust thou in the Living One Who dieth not, and hymn His praise. He sufficeth as the Knower of His bondmen's sins,",
+  "theme": "tawakal"
+ },
+ {
+  "id": 64013,
+  "surah": 64,
+  "surahName": "At-Taghaabun",
+  "ayah": 13,
+  "arabic": "ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ۚ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+  "translationId": "(Dialah) Allah tidak ada Tuhan selain Dia. Dan hendaklah orang-orang mukmin bertawakkal kepada Allah saja.",
+  "translationEn": "Allah! There is no Allah save Him. In Allah, therefore, let believers put their trust.",
+  "theme": "tawakal"
+ },
+ {
+  "id": 8002,
+  "surah": 8,
+  "surahName": "Al-Anfaal",
+  "ayah": 2,
+  "arabic": "إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ إِذَا ذُكِرَ ٱللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَـٰتُهُۥ زَادَتْهُمْ إِيمَـٰنًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ",
+  "translationId": "Sesungguhnya orang-orang yang beriman ialah mereka yang bila disebut nama Allah gemetarlah hati mereka, dan apabila dibacakan ayat-ayat-Nya bertambahlah iman mereka (karenanya), dan hanya kepada Tuhanlah mereka bertawakkal.",
+  "translationEn": "They only are the (true) believers whose hearts feel fear when Allah is mentioned, and when His revelations are recited unto them they increase their faith, and who trust in their Lord;",
+  "theme": "tawakal"
+ },
+ {
+  "id": 9129,
+  "surah": 9,
+  "surahName": "At-Tawba",
+  "ayah": 129,
+  "arabic": "فَإِن تَوَلَّوْا۟ فَقُلْ حَسْبِىَ ٱللَّهُ لَآ إِلَـٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ ٱلْعَرْشِ ٱلْعَظِيمِ",
+  "translationId": "Jika mereka berpaling (dari keimanan), maka katakanlah: \"Cukuplah Allah bagiku; tidak ada Tuhan selain Dia. Hanya kepada-Nya aku bertawakkal dan Dia adalah Tuhan yang memiliki 'Arsy yang agung\".",
+  "translationEn": "Now, if they turn away (O Muhammad) say: Allah sufficeth me. There is no Allah save Him. In Him have I put my trust, and He is Lord of the Tremendous Throne.",
+  "theme": "tawakal"
+ },
+ {
+  "id": 67029,
+  "surah": 67,
+  "surahName": "Al-Mulk",
+  "ayah": 29,
+  "arabic": "قُلْ هُوَ ٱلرَّحْمَـٰنُ ءَامَنَّا بِهِۦ وَعَلَيْهِ تَوَكَّلْنَا ۖ فَسَتَعْلَمُونَ مَنْ هُوَ فِى ضَلَـٰلٍ مُّبِينٍ",
+  "translationId": "Katakanlah: \"Dialah Allah Yang Maha Penyayang kami beriman kepada-Nya dan kepada-Nya-lah kami bertawakkal. Kelak kamu akan mengetahui siapakah yang berada dalam kesesatan yang nyata\".",
+  "translationEn": "Say: He is the Beneficent. In Him we believe and in Him we put our trust. And ye will soon know who it is that is in error manifest.",
+  "theme": "tawakal"
+ },
+ {
+  "id": 26217,
+  "surah": 26,
+  "surahName": "Ash-Shu'araa",
+  "ayah": 217,
+  "arabic": "وَتَوَكَّلْ عَلَى ٱلْعَزِيزِ ٱلرَّحِيمِ",
+  "translationId": "Dan bertawakkallah kepada (Allah) Yang Maha Perkasa lagi Maha Penyayang,",
+  "translationEn": "And put thy trust in the Mighty, the Merciful.",
+  "theme": "tawakal"
+ },
+ {
+  "id": 4132,
+  "surah": 4,
+  "surahName": "An-Nisaa",
+  "ayah": 132,
+  "arabic": "وَلِلَّهِ مَا فِى ٱلسَّمَـٰوَٰتِ وَمَا فِى ٱلْأَرْضِ ۚ وَكَفَىٰ بِٱللَّهِ وَكِيلًا",
+  "translationId": "Dan kepunyaan Allah-lah apa yang di langit dan apa yang di bumi. Cukuplah Allah sebagai Pemelihara.",
+  "translationEn": "Unto Allah belongeth whatsoever is in the heavens and whatsoever is in the earth. And Allah is sufficient as Defender.",
+  "theme": "tawakal"
+ },
+ {
+  "id": 33048,
+  "surah": 33,
+  "surahName": "Al-Ahzaab",
+  "ayah": 48,
+  "arabic": "وَلَا تُطِعِ ٱلْكَـٰفِرِينَ وَٱلْمُنَـٰفِقِينَ وَدَعْ أَذَىٰهُمْ وَتَوَكَّلْ عَلَى ٱللَّهِ ۚ وَكَفَىٰ بِٱللَّهِ وَكِيلًا",
+  "translationId": "Dan janganlah kamu menuruti orang-orang yang kafir dan orang-orang munafik itu, janganlah kamu hiraukan gangguan mereka dan bertawakkallah kepada Allah. Dan cukuplah Allah sebagai Pelindung.",
+  "translationEn": "And incline not to the disbelievers and the hypocrites. Disregard their noxious talk, and put thy trust in Allah. Allah is sufficient as Trustee.",
+  "theme": "tawakal"
+ }
+]

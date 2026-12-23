@@ -27,6 +27,9 @@ import androidx.compose.material3.IconButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import androidx.lifecycle.repeatOnLifecycle
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -57,6 +60,7 @@ import id.sunna.app.ui.tr
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.debounce
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.withContext
 
@@ -94,6 +98,17 @@ fun ReaderScreen(surahNo: Int, startAyah: Int, onBack: () -> Unit, openSurah: (I
             .distinctUntilChanged()
             .debounce(600)
             .collect { repo.markRead(surahNo, it) }
+    }
+
+    // Ten seconds with a surah open counts for the streak; repeats so reading past midnight counts for both days.
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    LaunchedEffect(lifecycle) {
+        lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            while (true) {
+                delay(10_000)
+                repo.markStreak()
+            }
+        }
     }
 
     Column(Modifier.fillMaxSize()) {

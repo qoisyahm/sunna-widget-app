@@ -1,9 +1,11 @@
 package id.sunna.app.ui.settings
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -12,10 +14,15 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextLinkStyles
@@ -29,15 +36,6 @@ import id.sunna.app.ui.tr
 
 @Composable
 fun SourcesScreen(onBack: () -> Unit) {
-    val context = LocalContext.current
-    fun asset(name: String) = context.assets.open(name).bufferedReader().use { it.readText() }
-    val sources = remember { asset("SOURCES.txt") }
-    val adhan = remember { asset("LICENSE-adhan.txt") }
-    val ofl = remember {
-        listOf("Geist", "scheherazadenew", "amiriquran", "notonaskharabic", "notokufiarabic", "ibmplexsansarabic", "reemkufi")
-            .map { asset("OFL-$it.txt") }
-    }
-
     Column(
         Modifier
             .fillMaxSize()
@@ -51,68 +49,51 @@ fun SourcesScreen(onBack: () -> Unit) {
         }
 
         Entry(
-            tr("Teks Al-Qur'an", "Quran text"),
+            tr("Al-Qur'an", "Quran"),
             tr(
-                "Teks Arab Uthmani dari Tanzil Project, disalin tanpa perubahan. Lisensi Creative Commons Attribution 3.0.",
-                "Uthmani Arabic text from the Tanzil Project, copied without changes. Creative Commons Attribution 3.0 license.",
+                "Teks Uthmani dari Tanzil Project, tidak diubah (CC BY 3.0). Terjemahan Kementerian Agama RI dan Pickthall (1930). Murottal Mishary Alafasy dari EveryAyah.",
+                "Uthmani text from the Tanzil Project, unchanged (CC BY 3.0). Translations by Pickthall (1930) and Kemenag RI. Recitation by Mishary Alafasy from EveryAyah.",
             ),
             link = "https://tanzil.net",
         )
         Entry(
-            tr("Terjemahan", "Translation"),
-            tr(
-                "Indonesia: terjemahan Kementerian Agama Republik Indonesia, dari Tanzil Project (id.indonesian). " +
-                    "Inggris: The Meaning of the Glorious Koran oleh Mohammed Marmaduke Pickthall (1930), domain publik, dari Tanzil Project (en.pickthall).",
-                "English: The Meaning of the Glorious Koran by Mohammed Marmaduke Pickthall (1930), public domain, from the Tanzil Project (en.pickthall). " +
-                    "Indonesian: translation by the Ministry of Religious Affairs of Indonesia (Kemenag), from the Tanzil Project (id.indonesian).",
-            ),
-        )
-        Entry(
-            tr("Ayat harian", "Daily verse"),
-            tr(
-                "Daftar ayat dipilih per tema (sabar, syukur, doa, dan lainnya). Setiap ayat ditampilkan dengan rujukan surah dan nomor ayatnya.",
-                "Verses are picked by theme (patience, gratitude, dua, and more). Each one is shown with its surah and verse number.",
-            ),
-        )
-        Entry(
             tr("Jadwal salat", "Prayer times"),
             tr(
-                "Dihitung di HP dengan library Adhan (Batoul Apps, lisensi MIT) memakai parameter Kementerian Agama RI: " +
-                    "sudut Subuh 20°, Isya 18°, ihtiyat 2 menit. Hasil bisa berbeda 1–2 menit dari jadwal resmi.",
-                "Calculated on your phone with the Adhan library (Batoul Apps, MIT license) using Kemenag RI parameters: " +
-                    "Fajr angle 20°, Isha 18°, 2-minute ihtiyat. Times may differ by 1–2 minutes from the official schedule.",
+                "Dihitung di HP dengan library Adhan, parameter Kemenag RI: Ashar mazhab Syafi'i, ihtiyat 2 menit, Imsak 10 menit sebelum Subuh. Bisa beda 1–2 menit dari jadwal resmi.",
+                "Calculated on your phone with the Adhan library, using Kemenag RI parameters: Asr per the Shafi'i school, 2-minute ihtiyat, Imsak 10 minutes before Fajr. May differ by 1–2 minutes from the official schedule.",
             ),
         )
         Entry(
             tr("Tanggal Hijriah", "Hijri date"),
-            tr(
-                "Kalender Umm al-Qura bawaan Android. Bisa berbeda satu hari dari penetapan Kementerian Agama yang memakai rukyat.",
-                "Android's built-in Umm al-Qura calendar. It may differ by one day from Kemenag, which uses moon sighting.",
-            ),
+            tr("Kalender Umm al-Qura. Bisa beda satu hari dari penetapan Kemenag.", "Umm al-Qura calendar. May differ by one day from Kemenag."),
         )
         Entry(
-            tr("Font", "Fonts"),
-            tr(
-                "Geist (The Geist Project Authors). Font Arab: Scheherazade New (SIL Global), Amiri Quran (The Amiri Quran Project Authors), Noto Naskh Arabic dan Noto Kufi Arabic (The Noto Project Authors), IBM Plex Sans Arabic (IBM Corp.), Reem Kufi (The Reem Kufi Project Authors). Semua lisensi SIL Open Font License 1.1.",
-                "Geist (The Geist Project Authors). Arabic: Scheherazade New (SIL Global), Amiri Quran (The Amiri Quran Project Authors), Noto Naskh Arabic and Noto Kufi Arabic (The Noto Project Authors), IBM Plex Sans Arabic (IBM Corp.), Reem Kufi (The Reem Kufi Project Authors). All under the SIL Open Font License 1.1.",
-            ),
-        )
-        Entry(
-            tr("Foto", "Photos"),
-            tr(
-                "Foto Masjidil Haram dan Masjid Nabawi dari Unsplash (Unsplash License), diolah jadi hitam-putih. Nama fotografer ada di teks lisensi di bawah.",
-                "Photos of Masjid al-Haram and Masjid an-Nabawi from Unsplash (Unsplash License), edited to black and white. Photographers are listed in the license text below.",
-            ),
-            link = "https://unsplash.com/license",
+            tr("Foto dan font", "Photos and fonts"),
+            tr("Foto dari Unsplash, diolah jadi hitam-putih. Font berlisensi SIL Open Font License 1.1.", "Photos from Unsplash, edited to black and white. Fonts under the SIL Open Font License 1.1."),
         )
 
-        HorizontalDivider(color = MaterialTheme.colorScheme.outline)
-        Text(tr("TEKS LISENSI", "LICENSE TEXTS"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
-        License(sources)
-        License(adhan)
-        ofl.forEach { License(it) }
+        Column {
+            Text(
+                tr("TEKS LISENSI", "LICENSE TEXTS"),
+                style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary,
+                modifier = Modifier.padding(top = 8.dp, bottom = 8.dp),
+            )
+            License(tr("Al-Qur'an, foto, dan audio", "Quran, photos and audio"), "SOURCES.txt")
+            License("Adhan", "LICENSE-adhan.txt")
+            fonts.forEach { (name, file) -> License(name, "OFL-$file.txt") }
+        }
     }
 }
+
+private val fonts = listOf(
+    "Geist" to "Geist",
+    "Scheherazade New" to "scheherazadenew",
+    "Amiri Quran" to "amiriquran",
+    "Noto Naskh Arabic" to "notonaskharabic",
+    "Noto Kufi Arabic" to "notokufiarabic",
+    "IBM Plex Sans Arabic" to "ibmplexsansarabic",
+    "Reem Kufi" to "reemkufi",
+)
 
 @Composable
 private fun Entry(title: String, body: String, link: String? = null) {
@@ -133,13 +114,28 @@ private fun Entry(title: String, body: String, link: String? = null) {
     }
 }
 
+/** One line until tapped; the full text has to ship with the app, but few people want to read it. */
 @Composable
-private fun License(text: String) {
-    Text(
-        text.trim(),
-        fontFamily = FontFamily.Monospace,
-        fontSize = 11.sp,
-        lineHeight = 15.sp,
-        color = MaterialTheme.colorScheme.onSurfaceVariant,
-    )
+private fun License(name: String, file: String) {
+    val context = LocalContext.current
+    var open by rememberSaveable(file) { mutableStateOf(false) }
+    HorizontalDivider(color = MaterialTheme.colorScheme.outline)
+    Row(
+        Modifier.fillMaxWidth().clickable(role = Role.Button) { open = !open }.padding(vertical = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.weight(1f))
+        Text(if (open) tr("Tutup", "Close") else tr("Lihat", "View"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    }
+    if (open) {
+        val text = remember(file) { context.assets.open(file).bufferedReader().use { it.readText() }.trim() }
+        Text(
+            text,
+            fontFamily = FontFamily.Monospace,
+            fontSize = 11.sp,
+            lineHeight = 15.sp,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(bottom = 16.dp),
+        )
+    }
 }

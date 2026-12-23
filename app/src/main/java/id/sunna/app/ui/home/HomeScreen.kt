@@ -119,9 +119,11 @@ fun HomeScreen(
             }
         }
         Spacer(Modifier.height(12.dp))
+        val s = if (reading.surah > 0) reading.surah else 1
+        StreakCard(state.date, Modifier.enter(80)) { openReader(s, reading.ayah.coerceAtLeast(1)) }
+        Spacer(Modifier.height(12.dp))
         state.ayah?.let { Box(Modifier.enter(110)) { AyahCard(it, ayahSize.scale, arabicFont.family()) } }
         Spacer(Modifier.height(12.dp))
-        val s = if (reading.surah > 0) reading.surah else 1
         ContinueCard(remember(s) { QuranRepository.surah(context, s) }, reading.ayah, Modifier.enter(160)) {
             openReader(s, reading.ayah.coerceAtLeast(1))
         }

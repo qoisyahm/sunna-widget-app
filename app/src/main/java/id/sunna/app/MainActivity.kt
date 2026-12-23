@@ -11,6 +11,10 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -79,7 +83,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 
 private enum class Tab(val label: String, val en: String) { BERANDA("Beranda", "Home"), QURAN("Quran", "Quran"), SALAT("Salat", "Prayer"), TASBIH("Tasbih", "Tasbih") }
-private enum class Page { TABS, READER, SETTINGS, SOURCES }
+private enum class Page { TABS, READER, CHAT, SETTINGS, SOURCES }
 
 class MainActivity : ComponentActivity() {
     // Tab asked for by a widget tap; the timestamp makes a repeated tap count again.
@@ -158,7 +162,9 @@ private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
     var readerSurah by rememberSaveable { mutableStateOf(1) }
     var readerAyah by rememberSaveable { mutableStateOf(1) }
     val context = LocalContext.current
-    val openReader: (Int, Int) -> Unit = { s, a -> readerSurah = s; readerAyah = a; page = Page.READER }
+    // Where the reader's back goes: the chat when a verse card was tapped there, else the tabs.
+    var readerFrom by rememberSaveable { mutableStateOf(Page.TABS) }
+    val openReader: (Int, Int) -> Unit = { s, a -> readerFrom = if (page == Page.CHAT) Page.CHAT else Page.TABS; readerSurah = s; readerAyah = a; page = Page.READER }
     LaunchedEffect(requested) {
         val target = when (requested?.first) {
             MainActivity.TAB_SALAT -> Tab.SALAT
@@ -176,11 +182,15 @@ private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
         tab = target
         page = Page.TABS
     }
-    BackHandler(enabled = page != Page.TABS) { page = if (page == Page.SOURCES) Page.SETTINGS else Page.TABS }
+    BackHandler(enabled = page != Page.TABS) {
+        page = when (page) { Page.SOURCES -> Page.SETTINGS; Page.READER -> readerFrom; else -> Page.TABS }
+    }
     BackHandler(enabled = page == Page.TABS && tab != Tab.BERANDA) { tab = Tab.BERANDA }
 
     Column(Modifier.statusBarsPadding()) {
         // iOS-style push for pages (new one slides in from the right), soft cross-fade between tabs.
+        // The bar below already covers the navigation inset, so imePadding inside must not add it again.
+        Box(Modifier.weight(1f).consumeWindowInsets(WindowInsets.navigationBars)) {
         AnimatedContent(
             page,
             transitionSpec = {
@@ -190,13 +200,14 @@ private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
                     .togetherWith(slideOutHorizontally(Motion.soft()) { w -> -w * dir / 4 } + fadeOut(tween(220)))
             },
             label = "page",
-            modifier = Modifier.weight(1f),
+            modifier = Modifier.fillMaxSize(),
         ) { p ->
             when (p) {
                 Page.SETTINGS -> SettingsScreen(prayerVm, onBack = { page = Page.TABS }, openSources = { page = Page.SOURCES })
                 Page.SOURCES -> SourcesScreen(onBack = { page = Page.SETTINGS })
+                Page.CHAT -> id.sunna.app.ui.chat.ChatScreen(openReader, onBack = { page = Page.TABS })
                 Page.READER -> androidx.compose.runtime.key(readerSurah) {
-                    ReaderScreen(readerSurah, readerAyah, onBack = { page = Page.TABS }, openSurah = { readerSurah = it; readerAyah = 1 })
+                    ReaderScreen(readerSurah, readerAyah, onBack = { page = readerFrom }, openSurah = { readerSurah = it; readerAyah = 1 })
                 }
                 Page.TABS -> AnimatedContent(
                     tab,
@@ -215,7 +226,35 @@ private fun App(requested: Pair<String, Long>?, prayerVm: PrayerViewModel) {
                 }
             }
         }
+        // Assistant bubble. Hidden on Tasbih, where the whole screen is the counter.
+        androidx.compose.animation.AnimatedVisibility(
+            visible = page == Page.TABS && tab != Tab.TASBIH,
+            enter = fadeIn(tween(200)) + scaleIn(tween(200), initialScale = 0.8f),
+            exit = fadeOut(tween(120)) + scaleOut(tween(120), targetScale = 0.8f),
+            modifier = Modifier.align(Alignment.BottomEnd).padding(end = 20.dp, bottom = 20.dp),
+        ) { AssistantBubble { page = Page.CHAT } }
+        }
         if (page == Page.TABS) BottomTabs(tab) { tab = it } else Spacer(Modifier.navigationBarsPadding())
+    }
+}
+
+@Composable
+private fun AssistantBubble(onClick: () -> Unit) {
+    val interaction = remember { MutableInteractionSource() }
+    Box(
+        Modifier
+            .size(56.dp)
+            .pressScale(interaction, 0.9f)
+            .background(MaterialTheme.colorScheme.onBackground, CircleShape)
+            .clickable(interaction, indication = null, onClickLabel = tr("Tanya SUNNA AI", "Ask SUNNA AI"), onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        androidx.compose.material3.Icon(
+            androidx.compose.ui.res.painterResource(R.drawable.ic_chat),
+            contentDescription = tr("Tanya SUNNA AI", "Ask SUNNA AI"),
+            tint = MaterialTheme.colorScheme.background,
+            modifier = Modifier.size(26.dp),
+        )
     }
 }
 

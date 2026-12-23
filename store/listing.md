@@ -4,7 +4,7 @@
 SUNNA Widget App
 
 ## Deskripsi singkat (maks 80)
-Widget ayat harian, jadwal salat, baca Quran, dan tasbih. Jalan offline.
+Widget ayat harian, jadwal salat, Quran, dan tasbih. Fitur utama jalan offline.
 
 ## Deskripsi lengkap (maks 4000)
 SUNNA menaruh ayat harian, jadwal salat, Al-Qur'an, dan tasbih langsung di home screen. Desainnya tenang, monokrom, dan tanpa gangguan.
@@ -16,7 +16,7 @@ BACA AL-QUR'AN
 114 surah dengan teks Arab dan terjemahan Indonesia atau Inggris. Cari surah, lanjutkan membaca dari terakhir kali berhenti, dan putar murottal Mishary Alafasy per ayat atau satu surah penuh.
 
 JADWAL SALAT
-Dihitung langsung di HP dengan parameter Kemenag RI (Subuh 20°, Isya 18°). Pakai lokasi perkiraan atau pilih kota sendiri. Countdown ke waktu salat berikutnya.
+Dihitung langsung di HP dengan parameter Kemenag RI (Subuh 20°, Isya 18°). Pakai lokasi perkiraan atau pilih kota sendiri. Ada countdown ke waktu salat berikutnya dan notifikasi waktu salat yang bisa diaktifkan.
 
 TARGET HARIAN
 Atur berapa ayat yang mau dibaca dan berapa dzikir yang mau dihitung tiap hari, lalu centang salat lima waktu.
@@ -27,28 +27,59 @@ Ketuk di mana saja untuk menghitung, dengan target 33, 99, atau angka sendiri. B
 6 WIDGET
 Ayat hari ini, salat berikutnya, jadwal hari ini, target harian, tasbih, dan pengingat harian. Tiga gaya: transparan, terang, gelap.
 
+SUNNA AI
+Tanya seputar Islam dan dapat jawaban singkat dengan rujukan ayat atau kitab. Jawaban dibuat AI dan bisa keliru, bukan fatwa. Ada batas pertanyaan per hari dan butuh internet.
+
+PENGINGAT HARIAN
+Kalimat pendek di widget yang ditulis AI sesuai fokus yang kamu pilih.
+
 PILIHAN TAMPILAN
 Bahasa Indonesia atau Inggris, tema terang atau gelap, enam font Arab.
 
 PRIVASI
-Tanpa akun dan tanpa pelacakan. Semua fitur jalan offline, kecuali audio murottal yang di-stream.
+Tanpa akun dan tanpa pelacakan. Fitur utama dan widget jalan offline. Murottal dan fitur AI butuh internet, dan teks yang kamu tulis untuk AI dikirim ke Google.
 
 Sumber teks dan lisensi lengkap ada di halaman Sumber Data dalam app.
 
 ---
 
 ## English short description
-Daily verse, prayer times, countdown and tasbih widgets. Offline, no ads.
+Daily verse, prayer times, Quran and tasbih widgets. Main features work offline.
 
 ## English full description
-SUNNA puts a daily verse, prayer times and a tasbih counter on your home screen, in a calm monochrome design.
+SUNNA puts a daily verse, prayer times, the Quran and a tasbih counter on your home screen, in a calm monochrome design.
 
-DAILY VERSE: one verse a day in Arabic with the Kemenag (Indonesian) or Pickthall (English) translation and its reference.
-PRAYER TIMES: calculated on your phone with Kemenag RI parameters, from your approximate location or a city you pick, with a countdown to the next prayer.
-TASBIH: tap anywhere to count, with 33, 99 or a custom target, also from a widget.
-5 WIDGETS in clear, light or dark style.
-Indonesian or English, light or dark theme, six Arabic fonts.
-No account, no ads, no tracking. Works offline.
+DAILY VERSE
+One verse a day in Arabic, with the Kemenag RI (Indonesian) or Pickthall (English) translation and its surah reference. The same verse appears in the app and in every widget.
+
+READ THE QURAN
+All 114 surahs in Arabic with an Indonesian or English translation. Search by surah, continue reading where you left off, and play Mishary Alafasy's recitation verse by verse or for a whole surah.
+
+PRAYER TIMES
+Calculated on your phone with Kemenag RI parameters (Fajr 20°, Isha 18°), from your approximate location or a city you pick. Includes a countdown to the next prayer and optional prayer time notifications.
+
+DAILY GOALS
+Choose how many verses to read and how much dhikr to count each day, and tick off the five daily prayers.
+
+TASBIH
+Tap anywhere to count, with a 33, 99 or custom target. Also available as a widget.
+
+6 WIDGETS
+Today's verse, next prayer, today's schedule, daily goals, tasbih and a daily reminder, in clear, light or dark style.
+
+SUNNA AI
+Ask about Islam and get a short answer with a verse or book reference. Answers are written by AI and can be wrong; they are not a fatwa. There is a daily question limit and it needs internet.
+
+DAILY REMINDER
+Short lines on your widget, written by AI for the focus you choose.
+
+YOUR WAY
+Indonesian or English, light or dark theme, and six Arabic fonts.
+
+PRIVACY
+No account and no tracking. The main features and widgets work offline. Recitation and the AI features need internet, and what you write to the AI is sent to Google.
+
+Text sources and full licenses are listed on the Sources page inside the app.
 
 ## Checklist aset (folder store/)
 - [x] Ikon 512x512: graphics/icon-512.png

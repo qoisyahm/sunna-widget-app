@@ -8,10 +8,14 @@ import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
+import kotlinx.serialization.json.Json
 import java.time.LocalDate
+import java.time.YearMonth
 import java.util.Locale
 
 /** One DataStore for the whole app, shared by the app UI and the widgets. */
@@ -28,6 +32,12 @@ enum class AppLang(val label: String, val locale: Locale) {
 enum class WidgetTheme(val label: String, val en: String) { TRANSPARAN("Transparan", "Clear"), TERANG("Terang", "Light"), GELAP("Gelap", "Dark") }
 enum class AppTheme(val label: String, val en: String) { SISTEM("Ikut sistem", "System"), TERANG("Terang", "Light"), GELAP("Gelap", "Dark") }
 enum class AyahSize(val label: String, val en: String, val scale: Float) { KECIL("Kecil", "Small", 0.85f), SEDANG("Sedang", "Medium", 1f), BESAR("Besar", "Large", 1.2f) }
+
+/** What rings at prayer time: SUNNA's own sound or the phone's default notification sound. */
+enum class SalatSound(val label: String, val en: String) { SUNNA("Suara SUNNA", "SUNNA sound"), BIASA("Notif biasa", "Phone default") }
+/** Slider steps for [SalatSound.SUNNA]; each level is its own file (tools/make_salat_sound.py). */
+val SALAT_LEVELS = 1..5
+const val SALAT_LEVEL_DEFAULT = 4
 
 /** Font for the Arabic ayah text. All are OFL; see the Sources screen. [complete] = has every Quran mark in the dataset. */
 enum class ArabicFontChoice(val label: String, val complete: Boolean = true) {
@@ -63,6 +73,9 @@ private object Keys {
     val appTheme = stringPreferencesKey("app_theme")
     val ayahSize = stringPreferencesKey("ayah_size")
     val onboarded = booleanPreferencesKey("onboarded")
+    val salatNotif = booleanPreferencesKey("salat_notif")
+    val salatSound = stringPreferencesKey("salat_sound")
+    val salatLevel = intPreferencesKey("salat_level")
     val count = intPreferencesKey("tasbih_count")
     val target = intPreferencesKey("tasbih_target")
     val todayTotal = intPreferencesKey("tasbih_today")
@@ -79,6 +92,18 @@ private object Keys {
     val salatDone = intPreferencesKey("salat_done")
     val salatDay = longPreferencesKey("salat_day")
     val userName = stringPreferencesKey("user_name")
+    val focus = stringPreferencesKey("focus")
+    val focusNote = stringPreferencesKey("focus_note")
+    val remindersId = stringPreferencesKey("reminders_id")
+    val remindersEn = stringPreferencesKey("reminders_en")
+    val quotesDay = longPreferencesKey("quotes_day")
+    val quotesFocus = stringPreferencesKey("quotes_focus")
+    val chatDay = longPreferencesKey("chat_day")
+    val chatUsed = intPreferencesKey("chat_used")
+    val streakRead = stringSetPreferencesKey("streak_read")
+    val streakRestored = stringSetPreferencesKey("streak_restored")
+    val restoreMonth = stringPreferencesKey("streak_restore_month")
+    val restoreUsed = intPreferencesKey("streak_restore_used")
 }
 
 private inline fun <reified E : Enum<E>> Preferences.enumOr(key: Preferences.Key<String>, default: E): E =
@@ -89,6 +114,9 @@ class SettingsRepository(private val context: Context) {
     val appTheme: Flow<AppTheme> = context.store.data.map { it.enumOr(Keys.appTheme, AppTheme.SISTEM) }
     val ayahSize: Flow<AyahSize> = context.store.data.map { it.enumOr(Keys.ayahSize, AyahSize.SEDANG) }
     val onboarded: Flow<Boolean> = context.store.data.map { it[Keys.onboarded] ?: false }
+    val salatNotif: Flow<Boolean> = context.store.data.map { it[Keys.salatNotif] ?: false }
+    val salatSound: Flow<SalatSound> = context.store.data.map { it.enumOr(Keys.salatSound, SalatSound.SUNNA) }
+    val salatLevel: Flow<Int> = context.store.data.map { (it[Keys.salatLevel] ?: SALAT_LEVEL_DEFAULT).coerceIn(SALAT_LEVELS) }
     val tasbih: Flow<Tasbih> = context.store.data.map { it.tasbih() }
     val appLang: Flow<AppLang> = context.store.data.map { it.appLang() }
     val arabicFont: Flow<ArabicFontChoice> = context.store.data.map { it.enumOr(Keys.arabicFont, ArabicFontChoice.SCHEHERAZADE_NEW) }
@@ -96,6 +124,8 @@ class SettingsRepository(private val context: Context) {
     val goals: Flow<DailyGoals> = context.store.data.map { it.goals() }
     /** What the user asked to be called during onboarding; empty if skipped. Stays on the phone. */
     val userName: Flow<String> = context.store.data.map { it[Keys.userName].orEmpty() }
+    val focus: Flow<List<FocusTheme>> = context.store.data.map { it.focus() }
+    val focusNote: Flow<String> = context.store.data.map { it[Keys.focusNote].orEmpty() }
 
     suspend fun setWidgetTheme(v: WidgetTheme) = context.store.edit { it[Keys.widgetTheme] = v.name }
     suspend fun setAppTheme(v: AppTheme) = context.store.edit { it[Keys.appTheme] = v.name }
@@ -103,6 +133,10 @@ class SettingsRepository(private val context: Context) {
     suspend fun setAppLang(v: AppLang) = context.store.edit { it[Keys.appLang] = v.name }
     suspend fun setArabicFont(v: ArabicFontChoice) = context.store.edit { it[Keys.arabicFont] = v.name }
     suspend fun setOnboarded() = context.store.edit { it[Keys.onboarded] = true }
+    suspend fun setSalatNotif(v: Boolean) = context.store.edit { it[Keys.salatNotif] = v }
+
+    suspend fun setSalatSound(v: SalatSound) = context.store.edit { it[Keys.salatSound] = v.name }
+    suspend fun setSalatLevel(v: Int) = context.store.edit { it[Keys.salatLevel] = v }
 
     suspend fun incrementTasbih() = context.store.edit {
         val today = LocalDate.now().toEpochDay()
@@ -128,7 +162,55 @@ class SettingsRepository(private val context: Context) {
         it[Keys.lastAyah] = ayah
     }
 
+    val streak: Flow<Streak> = context.store.data.map { it.streak() }
+
+    /** Today counts toward the reading streak. */
+    suspend fun markStreak() = context.store.edit {
+        it[Keys.streakRead] = it[Keys.streakRead].orEmpty() + LocalDate.now().toEpochDay().toString()
+    }
+
+    /** Fills the missed days behind the current run, using one restore for each. */
+    suspend fun restoreStreak() = context.store.edit {
+        val s = it.streak()
+        if (s.cost == 0) return@edit
+        it[Keys.streakRestored] = it[Keys.streakRestored].orEmpty() + s.missed.map(Long::toString)
+        it[Keys.restoreMonth] = YearMonth.now().toString()
+        it[Keys.restoreUsed] = RESTORES_PER_MONTH - s.restoresLeft + s.cost
+    }
+
     suspend fun setUserName(v: String) = context.store.edit { it[Keys.userName] = v.trim().take(30) }
+
+    /** Also bumps the widget tick, so the ayah and reminder widgets redraw with the new focus. */
+    suspend fun setFocus(v: List<FocusTheme>) = context.store.edit {
+        it[Keys.focus] = FocusTheme.encode(v)
+        it[Keys.tick] = System.currentTimeMillis()
+    }
+
+    suspend fun quotesStale(): Boolean = context.store.data.first().quotesStale()
+    suspend fun lastQuotes(): List<String> = context.store.data.first().reminders(AppLang.ID)
+
+    suspend fun setFocusNote(v: String) = context.store.edit { it[Keys.focusNote] = v.trim().take(500) }
+
+    /** Quote-widget lines written by the assistant for [focus], one list per language. Day 0 is today. */
+    suspend fun setReminders(id: List<String>, en: List<String>, focus: List<FocusTheme>) = context.store.edit {
+        it[Keys.remindersId] = Json.encodeToString(id)
+        it[Keys.remindersEn] = Json.encodeToString(en)
+        it[Keys.quotesDay] = LocalDate.now().toEpochDay()
+        it[Keys.quotesFocus] = QUOTES_VERSION + FocusTheme.encode(focus)
+        it[Keys.tick] = System.currentTimeMillis()
+    }
+
+    /** Questions left for SUNNA AI today. The no-cost quota is shared by every user, so each phone gets a few. */
+    val questionsLeft: Flow<Int> = context.store.data.map {
+        val used = if (it[Keys.chatDay] == LocalDate.now().toEpochDay()) it[Keys.chatUsed] ?: 0 else 0
+        (DAILY_QUESTIONS - used).coerceAtLeast(0)
+    }
+
+    suspend fun countQuestion() = context.store.edit {
+        val today = LocalDate.now().toEpochDay()
+        it[Keys.chatUsed] = (if (it[Keys.chatDay] == today) it[Keys.chatUsed] ?: 0 else 0) + 1
+        it[Keys.chatDay] = today
+    }
 
     suspend fun setReadGoal(v: Int) = context.store.edit { it[Keys.readGoal] = v.coerceIn(1, 1000) }
     suspend fun setDhikrGoal(v: Int) = context.store.edit { it[Keys.dhikrGoal] = v.coerceIn(1, 10000) }
@@ -149,9 +231,32 @@ class SettingsRepository(private val context: Context) {
     suspend fun touchWidgets() = context.store.edit { it[Keys.tick] = System.currentTimeMillis() }
 }
 
+/** 100 people asking this many stays under the backup model's 500 requests a day. */
+const val DAILY_QUESTIONS = 4
+
 fun Preferences.widgetTheme(): WidgetTheme = enumOr(Keys.widgetTheme, WidgetTheme.TRANSPARAN)
 
 fun Preferences.appLang(): AppLang = enumOr(Keys.appLang, AppLang.ID)
+
+fun Preferences.focus(): List<FocusTheme> = FocusTheme.parse(this[Keys.focus])
+
+fun Preferences.reminders(lang: AppLang): List<String> =
+    runCatching { Json.decodeFromString<List<String>>(this[if (lang == AppLang.EN) Keys.remindersEn else Keys.remindersId] ?: "[]") }
+        .getOrDefault(emptyList())
+
+/** Bump when the writing rules change, so phones replace lines written under the old ones. */
+private const val QUOTES_VERSION = "2:"
+
+fun Preferences.quotesDay(): Long = this[Keys.quotesDay] ?: 0L
+
+/** True when a new batch should be written: none yet, all lines used, or the focus themes changed (at most one batch a day). */
+fun Preferences.quotesStale(): Boolean {
+    if (this[Keys.onboarded] != true) return false
+    val age = LocalDate.now().toEpochDay() - quotesDay()
+    val size = minOf(reminders(AppLang.ID).size, reminders(AppLang.EN).size)
+    if (size > 0 && age == 0L) return false
+    return size == 0 || age < 0 || age >= size || this[Keys.quotesFocus] != QUOTES_VERSION + this[Keys.focus].orEmpty()
+}
 
 fun Preferences.tasbih(): Tasbih {
     val sameDay = this[Keys.todayDay] == LocalDate.now().toEpochDay()
@@ -162,6 +267,12 @@ fun Preferences.savedLocation(): SavedLocation? {
     val lat = this[doublePreferencesKey("lat")] ?: return null
     val lon = this[doublePreferencesKey("lon")] ?: return null
     return SavedLocation(lat, lon, this[stringPreferencesKey("city")] ?: "Lokasi tersimpan")
+}
+
+fun Preferences.streak(): Streak {
+    fun days(key: Preferences.Key<Set<String>>) = this[key].orEmpty().mapNotNull(String::toLongOrNull).toSet()
+    val used = if (this[Keys.restoreMonth] == YearMonth.now().toString()) this[Keys.restoreUsed] ?: 0 else 0
+    return streakOn(LocalDate.now().toEpochDay(), days(Keys.streakRead), days(Keys.streakRestored), (RESTORES_PER_MONTH - used).coerceAtLeast(0))
 }
 
 fun Preferences.reading() = ReadingProgress(this[Keys.lastSurah] ?: 0, this[Keys.lastAyah] ?: 0)

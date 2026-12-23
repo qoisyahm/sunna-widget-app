@@ -20,6 +20,7 @@ import androidx.glance.text.Text
 import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import id.sunna.app.data.AyahRepository
+import id.sunna.app.data.focus
 import id.sunna.app.data.appLang
 import id.sunna.app.data.widgetTheme
 import java.time.LocalDate
@@ -35,7 +36,7 @@ class AyahWidget : GlanceAppWidget() {
             val c = prefs.widgetTheme().colors()
             val lang = prefs.appLang()
             // Computed at render time, so a late worker still shows the right ayah.
-            val ayah = repo.ayahFor(LocalDate.now())
+            val ayah = repo.ayahFor(LocalDate.now(), prefs.focus())
             val size = LocalSize.current
             val showArabic = size.height >= 150.dp && ayah.arabic.length <= 160
             val compact = size.width < 200.dp

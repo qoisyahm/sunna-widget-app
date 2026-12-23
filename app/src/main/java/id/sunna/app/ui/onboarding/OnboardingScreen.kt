@@ -80,10 +80,13 @@ import id.sunna.app.R
 import id.sunna.app.data.AppLang
 import id.sunna.app.data.ArabicFontChoice
 import id.sunna.app.data.AyahRepository
+import id.sunna.app.data.FocusTheme
+import id.sunna.app.ai.Assistant
+import id.sunna.app.ui.focus.FocusPicker
 import id.sunna.app.data.Prayer
 import id.sunna.app.data.SettingsRepository
 import id.sunna.app.ui.LocalLang
-import id.sunna.app.ui.home.WidgetPinList
+import id.sunna.app.ui.home.WidgetGuide
 import id.sunna.app.ui.home.WidgetThemeOptions
 import id.sunna.app.ui.salat.LocationSetupCard
 import id.sunna.app.ui.salat.PrayerState
@@ -100,7 +103,7 @@ import java.time.format.DateTimeFormatter
 
 private const val PRIVACY_URL = "https://qoisyahm.github.io/sunna-privacy/"
 
-private enum class Step { WELCOME, LOCATION, NAME, READ_GOAL, DHIKR_GOAL, WIDGETS, READY }
+private enum class Step { WELCOME, LOCATION, NAME, FOCUS, READ_GOAL, DHIKR_GOAL, WIDGETS, READY }
 
 /**
  * First-run flow: welcome, location, a short "get to know you" (name and two daily goals),
@@ -126,6 +129,14 @@ fun OnboardingScreen(prayerVm: PrayerViewModel, onDone: () -> Unit) {
             Step.WELCOME -> Welcome(::next)
             Step.LOCATION -> LocationStep(prayerVm, ::next)
             Step.NAME -> NameStep { scope.launch { repo.setUserName(it); next() } }
+            Step.FOCUS -> FocusStep(name) { focus, note, plan ->
+                scope.launch {
+                    repo.setFocus(focus)
+                    repo.setFocusNote(note)
+                    if (plan != null) repo.setReminders(plan.remindersId, plan.remindersEn, focus)
+                    next()
+                }
+            }
             Step.READ_GOAL -> QuestionStep(
                 progress = 1, total = 2,
                 question = tr("Berapa ayat Quran yang ingin kamu baca tiap hari?", "How many verses of Quran do you want to read each day?"),
@@ -394,6 +405,110 @@ private fun Typewriter(text: String, style: TextStyle) {
     Text(text.take(shown), style = style)
 }
 
+// ---------------------------------------------------------------- focus (what to improve)
+
+/**
+ * The user writes what they want to work on. With the assistant set up, Gemini picks the themes
+ * and writes personal reminder lines (filtered in Assistant.safeReminder); otherwise, or if the
+ * call fails, the user just picks themes by hand. Verses always come from the curated dataset.
+ */
+@Composable
+private fun FocusStep(name: String, onDone: (List<FocusTheme>, String, Assistant.FocusPlan?) -> Unit) {
+    val context = LocalContext.current
+    val lang = LocalLang.current
+    var text by rememberSaveable { mutableStateOf("") }
+    var phase by rememberSaveable { mutableIntStateOf(0) } // 0 write, 1 thinking, 2 review
+    var plan by remember { mutableStateOf<Assistant.FocusPlan?>(null) }
+    var picked by remember { mutableStateOf(listOf<FocusTheme>()) }
+    var failed by remember { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val canAi = remember { Assistant.available(context) }
+
+    fun submit() {
+        if (!canAi || text.isBlank()) { failed = canAi && text.isNotBlank(); phase = 2; return }
+        phase = 1
+        scope.launch {
+            runCatching { Assistant.planFocus(text) }
+                .onSuccess { plan = it; picked = it.themes }
+                .onFailure { failed = true }
+            phase = 2
+        }
+    }
+
+    Column(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(horizontal = 24.dp, vertical = 16.dp)) {
+        Crescent(Modifier.align(Alignment.CenterHorizontally))
+        Spacer(Modifier.height(28.dp))
+        when (phase) {
+            0 -> {
+                val hi = if (name.isBlank()) "" else "$name, "
+                Typewriter(
+                    lang.t(
+                        "${hi}apa yang ingin kamu perbaiki atau perdalam dari dirimu?\n\nCeritakan singkat saja, misalnya: salatku masih sering bolong dan aku gampang marah.",
+                        "${hi}what would you like to improve or grow in?\n\nKeep it short, for example: I often miss prayers and I lose my temper easily.",
+                    ).replaceFirstChar { it.uppercase() },
+                    MaterialTheme.typography.headlineSmall,
+                )
+                Spacer(Modifier.weight(1f))
+                Row(verticalAlignment = Alignment.Bottom) {
+                    OutlinedTextField(
+                        value = text,
+                        onValueChange = { text = it.take(500) },
+                        placeholder = { Text(tr("Tulis di sini…", "Write here…")) },
+                        maxLines = 5,
+                        shape = RoundedCornerShape(16.dp),
+                        colors = OutlinedTextFieldDefaults.colors(
+                            unfocusedBorderColor = MaterialTheme.colorScheme.outline,
+                            focusedBorderColor = MaterialTheme.colorScheme.tertiary,
+                        ),
+                        modifier = Modifier.weight(1f),
+                    )
+                    Spacer(Modifier.width(10.dp))
+                    SendButton(enabled = text.isNotBlank()) { submit() }
+                }
+                Text(
+                    tr("Tulisanmu dikirim ke Google AI untuk memilih tema dan menulis pengingat. Jangan tulis data pribadi.", "Your note is sent to Google AI to pick themes and write reminders. Leave out personal details."),
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(top = 10.dp),
+                )
+                TextButton(onClick = { text = ""; phase = 2 }, modifier = Modifier.align(Alignment.End)) {
+                    Text(tr("Pilih sendiri", "Pick myself"), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+            1 -> {
+                Typewriter(tr("Sebentar, SUNNA lagi menyiapkan pengingat buat kamu…", "One moment, SUNNA is preparing your reminders…"), MaterialTheme.typography.headlineSmall)
+                Spacer(Modifier.weight(1f))
+            }
+            else -> {
+                val p = plan
+                Typewriter(
+                    when {
+                        p != null -> tr("Ini fokusmu. Ayat harian dan pengingat di widget akan mengarah ke sini. Boleh diubah.", "Here's your focus. Your daily verse and widget reminders will lean this way. Feel free to change it.")
+                        failed -> tr("Maaf, SUNNA belum bisa membaca ceritamu sekarang. Pilih sendiri fokusmu, maksimal 3.", "Sorry, SUNNA couldn't read that right now. Pick your focus yourself, up to 3.")
+                        else -> tr("Pilih fokusmu, maksimal 3. Ayat harian akan diambil dari tema ini.", "Pick your focus, up to 3. Your daily verse will be drawn from these themes.")
+                    },
+                    MaterialTheme.typography.titleLarge,
+                )
+                Spacer(Modifier.height(20.dp))
+                FocusPicker(picked, { picked = it })
+                if (p != null && p.remindersId.isNotEmpty()) {
+                    Spacer(Modifier.height(24.dp))
+                    Text(tr("CONTOH PENGINGAT", "SAMPLE REMINDERS"), style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.secondary)
+                    Spacer(Modifier.height(8.dp))
+                    (if (lang == AppLang.EN) p.remindersEn else p.remindersId).ifEmpty { p.remindersId }.take(2).forEach {
+                        Text("“$it”", style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(vertical = 4.dp))
+                    }
+                }
+                Spacer(Modifier.weight(1f))
+                Button(
+                    onClick = { onDone(picked, text, plan) },
+                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.onBackground, contentColor = MaterialTheme.colorScheme.background),
+                    modifier = Modifier.fillMaxWidth().height(54.dp),
+                ) { Text(tr("Lanjut", "Continue"), style = MaterialTheme.typography.titleMedium) }
+            }
+        }
+    }
+}
+
 // ---------------------------------------------------------------- questions
 
 @Composable
@@ -445,13 +560,13 @@ private fun <T> QuestionStep(
 private fun WidgetsStep(onNext: () -> Unit) {
     StepScaffold(primary = tr("Lanjut", "Continue"), onPrimary = onNext) {
         Title(
-            tr("Taruh SUNNA di layar utama", "Put SUNNA on your home screen"),
-            tr("Pilih gaya widget, lalu pasang yang kamu mau. Bisa ditambah nanti dari Pengaturan.", "Pick a widget style, then add the ones you want. You can add more later from Settings."),
+            tr("Fitur utama SUNNA ada di widget", "SUNNA lives in its widgets"),
+            tr("Geser, pilih, pasang. Bisa ditambah nanti dari Pengaturan.", "Swipe, pick, add. You can add more later from Settings."),
         )
         Spacer(Modifier.height(24.dp))
+        WidgetGuide()
+        Spacer(Modifier.height(24.dp))
         WidgetThemeOptions()
-        Spacer(Modifier.height(16.dp))
-        WidgetPinList()
     }
 }
 
