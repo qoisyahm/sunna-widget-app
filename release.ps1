@@ -24,7 +24,7 @@ function Find-Keytool {
 }
 
 if (-not (Test-Path $props)) {
-    if (Test-Path $jks) { throw 'sunna-upload.jks exists but keystore.properties is missing. Recreate keystore.properties by hand (see RELEASE.md).' }
+    if (Test-Path $jks) { throw 'sunna-upload.jks exists but keystore.properties is missing. Recreate keystore.properties by hand.' }
     Write-Host 'Membuat upload key baru.' -ForegroundColor Cyan
     $s1 = Read-Host 'Password kunci (min. 6 karakter)' -AsSecureString
     $s2 = Read-Host 'Ulangi password' -AsSecureString

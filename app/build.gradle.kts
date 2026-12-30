@@ -24,7 +24,7 @@ android {
         versionName = "0.1.3"
     }
 
-    // Upload key for Play. keystore.properties and the .jks stay out of git; see RELEASE.md.
+    // Upload key for Play. keystore.properties and the .jks stay out of git.
     val keystoreFile = rootProject.file("keystore.properties")
     signingConfigs {
         if (keystoreFile.exists()) {
